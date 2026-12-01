@@ -1,0 +1,257 @@
+{
+ "date": "2026-11-23T16:40:22.687Z",
+ "results": [
+  {
+   "id": "TC-F01",
+   "area": "Functional",
+   "req": "FR1",
+   "steps": "Open every page at 1440 px and read the main menu",
+   "expected": "Home, Products, Producers, Events, Contact Us on every page, the active page marked with aria-current",
+   "actual": "Menu identical on 17 pages, aria-current correct",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F02",
+   "area": "Functional",
+   "req": "FR1",
+   "steps": "At 820 px press the menu button, then Escape",
+   "expected": "Menu opens with aria-expanded true, Escape closes it and focus returns to the button",
+   "actual": "hidden true, opened true (aria-expanded true), closed true, focus on menu-btn",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F03",
+   "area": "Functional",
+   "req": "FR1",
+   "steps": "At 390 px tap Events in the bottom bar",
+   "expected": "Bottom bar with 5 links is fixed on screen and opens the page",
+   "actual": "Home, Products, Producers, Events, Contact Us, opened events.html",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F04",
+   "area": "Functional",
+   "req": "FR2, FR3",
+   "steps": "Type \"cheese\" in the hero search and press Enter",
+   "expected": "Products opens with only the matching products",
+   "actual": "2 products shown, Fresh goat cheese & tvaroh, Farmhouse cheese selection",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F05",
+   "area": "Functional",
+   "req": "FR2, FR3",
+   "steps": "Click the Wine category tile on Home",
+   "expected": "Products shows the 3 wine products, the Wine chip is pressed",
+   "actual": "3 products shown, Wine chip aria-pressed true",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F06",
+   "area": "Functional",
+   "req": "FR3",
+   "steps": "Tick area Beroun, then Pick-up box, then Clear all filters",
+   "expected": "4, then 3 products, then all 12, the count is announced in a status region",
+   "actual": "4 products shown / 3 products shown / 12 products shown",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F07",
+   "area": "Functional",
+   "req": "FR3",
+   "steps": "Choose Sort \"Price, high to low\", then \"Name A-Z\"",
+   "expected": "Cards are ordered by price, then alphabetically",
+   "actual": "prices 450 390 320 320 290 260 250 160 120 95 85 45, first by name \"Barrel-aged white wine\"",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F08",
+   "area": "Functional",
+   "req": "FR3, FR5",
+   "steps": "Click \"Where to visit / buy\" on Fresh goat cheese",
+   "expected": "The profile of Farma Pod Skalou opens",
+   "actual": "producer-farma.html, h1 \"Farma Pod Skalou\"",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F09",
+   "area": "Functional",
+   "req": "FR4",
+   "steps": "Search \"nizbor\" (without accent), choose the Wine chip, click map pin 1",
+   "expected": "1 producer, then 2 producers, pin 1 opens Farma Pod Skalou",
+   "actual": "1 producer shown / 2 producers shown / pin opened producer-farma.html",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F10",
+   "area": "Functional",
+   "req": "FR5",
+   "steps": "On a producer profile read the week table and the directions link",
+   "expected": "Today is highlighted, Mapy.cz opens in a new tab with rel noopener",
+   "actual": "today row \"Mon (today)\", link target _blank, rel noopener, https://mapy.cz/zakladni?q=Pod",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F11",
+   "area": "Functional",
+   "req": "FR6",
+   "steps": "Press the right arrow on the Ongoing tab, open events.html#vinobrani",
+   "expected": "Past tab gets focus and shows its panel, the address opens the tab holding the event",
+   "actual": "focus tab-past, past panel shown true, ongoing hidden true, hash opens Past true",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F12",
+   "area": "Functional",
+   "req": "FR6",
+   "steps": "Go to the next month and click 6 December",
+   "expected": "December is shown, the day lists its events in a live region",
+   "actual": "November 2026 > December 2026, \"Sunday 6 December lists Crafts pop-up shop, Advent market, Pottery workshop\"",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F13",
+   "area": "Functional",
+   "req": "FR7",
+   "steps": "Send Request addition empty, with a wrong email, then correctly, close with Escape",
+   "expected": "4 error messages and focus on the first field, email error with aria-invalid, thank-you dialog with focus on Close, focus returns to Send request",
+   "actual": "4 errors, focus ev-name, \"Enter an email address like name@example.cz.\" (aria-invalid true), dialog true focus \"Close\", closed true focus \"Send request\"",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F14",
+   "area": "Functional",
+   "req": "FR8",
+   "steps": "Send Register your business without the privacy box, then with it, then send the contact form",
+   "expected": "Error for the privacy box, then thank-you messages for both forms",
+   "actual": "\"Please tick this box to continue.\", dialog before tick false, then \"Thank you! Your registration was sent and is waiti\", contact \"Thank you! Your message was sent. We usu\"",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F15",
+   "area": "Functional",
+   "req": "FR10",
+   "steps": "Click CZ in the language switch",
+   "expected": "Czech home page with lang=\"cs\"",
+   "actual": "lang cs, h1 \"Ochutnejte Berounsko přímo od lidí, kteř\"",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F16",
+   "area": "Functional",
+   "req": "FR9, brief",
+   "steps": "Open every page, read the header, read the first page",
+   "expected": "Student and teaching notice in every header, project authors in the header of the first page",
+   "actual": "notice on 17 of 17 pages, authors Akhin Asokan Nair, Yati Su, Satyam Dwivedi, Anchal Singh",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-R01",
+   "area": "Responsive",
+   "req": "NFR1",
+   "steps": "Open all 17 pages at 320, 390, 820 and 1440 px",
+   "expected": "The page is never wider than the window",
+   "actual": "0 of 68 page views scroll sideways",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-R02",
+   "area": "Responsive",
+   "req": "NFR1",
+   "steps": "Open Products at 1440, 820 and 390 px and read the layout",
+   "expected": "Desktop full menu, 3 columns and side filters, tablet menu button, 2 columns, mobile bottom bar and 2 columns",
+   "actual": "desktop {\"menuBtn\":false,\"bottom\":false,\"cols\":3,\"filtersSide\":2}, tablet {\"menuBtn\":true,\"bottom\":false,\"cols\":2,\"filtersSide\":1}, mobile {\"menuBtn\":true,\"bottom\":true,\"cols\":2,\"filtersSide\":1}",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-R03",
+   "area": "Responsive",
+   "req": "NFR5",
+   "steps": "Open Home on a phone (390 px, pixel ratio 1.75)",
+   "expected": "The browser picks a smaller hero photo, not the 1600 px one",
+   "actual": "bg-beroun-square-dusk-720.webp",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-A08",
+   "area": "Accessibility",
+   "req": "WCAG 2.4.1",
+   "steps": "Press Tab once on Home, then Enter",
+   "expected": "A visible \"Skip to main content\" link appears first and moves focus to the main content",
+   "actual": "\"Skip to main content\" shown at top 12px, focus moved to #main",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-B01",
+   "area": "Backend and AJAX",
+   "req": "NFR6",
+   "steps": "Over http call BerounskoApi.get() for products, events and producers, then BerounskoApi.send(\"contact\")",
+   "expected": "JSON datasets load with fetch, the send answers like the future server",
+   "actual": "products 12, events 9, producers 8, send ok true (mock true)",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-B02",
+   "area": "Backend and AJAX",
+   "req": "NFR6",
+   "steps": "Read the action and method of every form",
+   "expected": "Each form posts to a future backend endpoint",
+   "actual": "api/events/request, api/contact, api/register, api/plan-day",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-B03",
+   "area": "Third-party APIs",
+   "req": "NFR7",
+   "steps": "Open Home online, then again with the network switched off",
+   "expected": "When Open-Meteo answers, the forecast is shown with attribution. When the API refuses or the network is off, the box stays hidden without errors",
+   "actual": "Open-Meteo answered HTTP 429 (daily request limit of the test machine reached), box hidden true, offline hidden true, errors 0",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-B04",
+   "area": "Third-party APIs",
+   "req": "NFR7",
+   "steps": "Read CONFIG in main.js",
+   "expected": "Settings for the backend, Open-Meteo, Mapy.cz and Gemini in one place",
+   "actual": "openMeteo, mapy, gemini, apiBase, endpoints",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-B06",
+   "area": "AI assistant",
+   "req": "NFR7",
+   "steps": "From disk without a key, open the assistant on the Farma Pod Skalou page and ask about this weekend, \"this farm\", the way to Karlštejn and football, then press Escape",
+   "expected": "Focus goes to the question field, answers come from the site data with links to our pages, an off-topic question gets no invented answer, Escape closes and focus returns to the button",
+   "actual": "weekend \"Farmers’ market on Husovo náměstí (Marke\" (3 links), this farm \"Farma Pod Skalou is a goat far\", Karlštejn \"The S7 train from Praha h\", football \"I do not have an answer t\", closed true, focus assistant-btn",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-S02",
+   "area": "Technical SEO",
+   "req": "NFR8",
+   "steps": "Read title, description, canonical, Open Graph, JSON-LD and h1 of every page, compare with sitemap.xml",
+   "expected": "Unique title and description, one h1, valid JSON-LD, every public page in the sitemap",
+   "actual": "17 pages, 17 unique titles, all JSON-LD valid, sitemap complete",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-P02",
+   "area": "Speed",
+   "req": "NFR5",
+   "steps": "Load 7 key pages at 390 px with an empty cache on emulated Fast 4G (9 Mbit/s, 85 ms) and Slow 4G (1.6 Mbit/s, 150 ms)",
+   "expected": "Every page fully loads in under 3 s on Fast 4G",
+   "actual": "Fast 4G load 422-599 ms, Slow 4G 1239-2607 ms",
+   "status": "Passed"
+  },
+  {
+   "id": "TC-F17",
+   "area": "Functional",
+   "req": "DoD 11",
+   "steps": "Collect JavaScript errors during all tests above (failed requests to outside APIs are handled by the page and not counted)",
+   "expected": "No JavaScript errors",
+   "actual": "0 errors",
+   "status": "Passed"
+  }
+ ]
+}

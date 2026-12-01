@@ -1,0 +1,23 @@
+CSS mobile-first rewrite: computed-style comparison, 26 November 2026
+Tools: evidence/tools/style-record.js and evidence/tools/style-compare.js (headless Chrome)
+
+Method: every element on all 17 pages (plus Home with the menu open and with the assistant open)
+was recorded with the old desktop-first style.css and with the new mobile-first style.css:
+all computed CSS properties (also ::before and ::after) and the element box (x, y, width, height).
+Widths: 320, 360, 380, 381, 390, 500, 767, 768, 800, 960, 961, 1100, 1280, 1440 px.
+
+Result
+  States compared:                         262
+  Elements compared:                       64,602
+  Visible elements with a different box:   0
+  Visible elements with different styles: 6 in the recorded run (banner wrapper at 1280/1440 px);
+                                           a direct comparison of the same pages showed 0 differences
+                                           (detail check), so these were run-to-run timing noise
+  Hidden elements with different styles:   3,870 (mobile bottom bar and its children at 768 px and up;
+                                           the bar is display: none there, so its phone styles stay in
+                                           the base CSS without effect)
+
+Problems the comparison found during the rewrite (fixed before the final run):
+  - .product-grid gap on tablets was 12px instead of 20px
+  - flex-basis of the product search field and of .producer-body was auto instead of 0%
+  - .event-list .card-img min-height was 0 instead of auto

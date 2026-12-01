@@ -1,0 +1,23 @@
+DEMO: Your plan is ready. | A slow day in Berounsko, SaturdayOpening hours and travel times checked.9:15-10:15Farmers’ market on Husovo náměstíVisit Farmers’ market on Husovo náměstí. It takes place on your date.From the station about 10 min on foot.10:30-12:30Museum of the Bohemian KarstExplore Museum of the Bohemian Karst. Geology, fossils and local history on Husovo náměstí.From the last stop a short walk.13:00-14:00State
+NOSCHEMA : Your plan is ready. | steps: intent=is-done(dairy, nature, crafts, avoid wine); retrieval=is-done(9 places); planner=is-done(done); checker=is-done(done); writer=is-done(done)
+   calls: Intent agent of Be+schema > Intent agent of Be > Planner agent of B > Planner agent of B > Writer agent of Be key ok: true
+   result: Mock planPersonalised with AI. Opening hours and travel times checked.A calm Saturday with goat cheese and limestone views.9:35-10:35Museum of the Bohemian KarstVisit Museum of the Bohemian Karst. Open on your dateAbout 30 min11:35-12:35Local crafts pop-up shopVisit Local crafts pop-up shop. Open on
+FENCED : Your plan is ready. | steps: intent=is-done(dairy, nature, crafts, avoid wine); retrieval=is-done(9 places); planner=is-done(done); checker=is-done(done); writer=is-done(done)
+   calls: Intent agent of Be+schema > Planner agent of B+schema > Planner agent of B+schema > Writer agent of Be+schema key ok: true
+   result: Mock planPersonalised with AI. Opening hours and travel times checked.A calm Saturday with goat cheese and limestone views.9:35-10:35Museum of the Bohemian KarstVisit Museum of the Bohemian Karst. Open on your dateAbout 30 min11:35-12:35Local crafts pop-up shopVisit Local crafts pop-up shop. Open on
+OK : Your plan is ready. | steps: intent=is-done(dairy, nature, crafts, avoid wine); retrieval=is-done(9 places); planner=is-done(done); checker=is-done(done); writer=is-done(done)
+   calls: Intent agent of Be+schema > Planner agent of B+schema > Planner agent of B+schema > Writer agent of Be+schema key ok: true
+   result: Mock planPersonalised with AI. Opening hours and travel times checked.A calm Saturday with goat cheese and limestone views.9:35-10:35Museum of the Bohemian KarstVisit Museum of the Bohemian Karst. Open on your dateAbout 30 min11:35-12:35Local crafts pop-up shopVisit Local crafts pop-up shop. Open on
+QUOTA: The free Gemini limit was reached. Please wait a minute and try again. Here is a plan based on opening hours and travel times instead.
+BADKEY: The API key was not accepted. Please check it in Google AI Studio. Here is a plan based on opening hours and travel times instead.
+CHECKER: {
+  weekday: 'Saturday',
+  cands: 'karst-museum,farmers-market,statek,farma,karlstejn-castle,velka-amerika',
+  bad: [
+    'Stop 1 uses the id "nope", which is not in the candidate list.',
+    'Stop 2 (Museum of the Bohemian Karst) is outside its opening hours 09:00-17:00.',
+    'Stop 2 (Museum of the Bohemian Karst) leaves only -65 minutes to get there, it needs about 8.'
+  ],
+  good: []
+}
+ERRORS []

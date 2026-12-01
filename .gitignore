@@ -1,0 +1,4 @@
+# Holds the Gemini API key. Never commit it or put it in the ZIP (F3).
+.env
+
+__pycache__/

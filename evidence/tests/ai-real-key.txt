@@ -1,0 +1,8 @@
+AI test with a real Gemini key, 2026-12-01, headless Chrome, local server (server/serve.py).
+One chat page and one day plan. AI answers differ from run to run. The key is not part of this file.
+
+chat "where can I buy goat cheese" after 1.6 s: Assistant, You can buy fresh goat cheese at Farma Pod Skalou in Srbsko. Their farm shop is open on Friday, Saturday, and Sunday from 9:00 to 17:00, and you can also find them at the Beroun farmers' market.Farma Pod SkalouAnswered with AI from Berounsko Hub listings
+chat "Hi" after 1.8 s: Assistant, Hello again! How can I help you today? Do you have more questions about local producers, markets, or sights in the Beroun region?Answered with AI from Berounsko Hub listings
+chat "kde koupit víno?" after 1.6 s: Assistant, Víno z Berounska můžete koupit na několika skvělých místech. Například v rodinném vinohradu Vinice Na Stráni v Tetíně (otevřeno Pá-Ne 10:00-17:00) nebo ve vinném sklepě Sklípek U Berounky v Karlštejně (otevřeno So-Ne 12:00-18:00). Jejich vína najdete také na berounských trzích.Sklípek U BerounkyVinice Na StrániAnswere
+plan after 2.7 s: Your plan is ready.
+plan marked as AI: true, stops: 4

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.className = "js";</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan my day | Berounsko Hub</title>
+  <meta name="description" content="Plan a relaxed day out in the Beroun district. Get a timetable of local farm shops, wine cellars, markets and sights that are open on your date.">
+  <link rel="canonical" href="https://www.berounskohub.cz/pages/plan.html">
+  <meta name="theme-color" content="#2F4536">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Berounsko Hub">
+  <meta property="og:title" content="Plan my day | Berounsko Hub">
+  <meta property="og:description" content="Plan a relaxed day out in the Beroun district. Get a timetable of local farm shops, wine cellars, markets and sights that are open on your date.">
+  <meta property="og:url" content="https://www.berounskohub.cz/pages/plan.html">
+  <meta property="og:image" content="https://www.berounskohub.cz/assets/img/backgrounds/bg-velka-amerika-960.webp">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/img/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" fetchpriority="high" type="image/webp" imagesrcset="../assets/img/backgrounds/bg-velka-amerika-480.webp 480w, ../assets/img/backgrounds/bg-velka-amerika-720.webp 720w, ../assets/img/backgrounds/bg-velka-amerika-960.webp 960w" imagesizes="(min-width: 1248px) 1200px, (min-width: 961px) calc(100vw - 48px), (min-width: 768px) calc(100vw - 40px), calc(100vw - 32px)">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/config.js" defer></script>
+  <script src="../assets/js/api.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/agents.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.berounskohub.cz/"}, {"@type": "ListItem", "position": 2, "name": "Plan my day", "item": "https://www.berounskohub.cz/pages/plan.html"}]}</script>
+</head>
+<body class="pg-plan has-bg bg-register">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <p class="notice"><strong>Student project.</strong> Made by students of ČZU Prague for teaching only. Businesses, prices and events are examples. Authors Akhin Asokan Nair, Yati Su, Satyam Dwivedi, Anchal Singh.</p>
+    <div class="bar wrap">
+      <a class="brand" href="../index.html"><img src="../assets/img/brand/logo.svg" alt="" width="28" height="28">Berounsko Hub</a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/products.html">Products</a></li>
+          <li><a href="../pages/producer.html">Producers</a></li>
+          <li><a href="../pages/events.html">Events</a></li>
+          <li><a href="../pages/contact-about.html">Contact Us</a></li>
+          <li class="nav-join"><a href="../pages/register.html">Join as producer</a></li>
+        </ul>
+      </nav>
+      <div class="hdr-actions">
+        <ul class="lang" aria-label="Language">
+          <li><a href="../index.html" lang="en" hreflang="en" aria-current="true" title="English">EN</a></li>
+          <li><a href="../pages/index-cs.html" lang="cs" hreflang="cs" title="Čeština">CZ</a></li>
+        </ul>
+        <a class="btn btn-sm join" href="../pages/register.html">Join as producer</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="visually-hidden">Menu</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="banner" aria-labelledby="page-title">
+      <div class="wrap">
+        <div class="banner-media">
+          <img src="../assets/img/backgrounds/bg-velka-amerika-960.webp" srcset="../assets/img/backgrounds/bg-velka-amerika-480.webp 480w, ../assets/img/backgrounds/bg-velka-amerika-720.webp 720w, ../assets/img/backgrounds/bg-velka-amerika-960.webp 960w" sizes="(min-width: 1248px) 1200px, (min-width: 961px) calc(100vw - 48px), (min-width: 768px) calc(100vw - 40px), calc(100vw - 32px)" width="960" height="635" alt="" fetchpriority="high" decoding="async">
+          <div class="glass-dark banner-text">
+            <nav class="crumbs" aria-label="Breadcrumb">
+              <ol>
+                <li><a href="../index.html">Home</a></li>
+                <li aria-current="page">Plan my day</li>
+              </ol>
+            </nav>
+            <h1 id="page-title">Plan your day in Berounsko</h1>
+            <p>Pick a date and what you enjoy. We build a relaxed day out with farm shops, wine cellars, markets and sights that are open that day, all within easy reach of the train.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap layout-plan">
+      <section class="glass box" aria-labelledby="plan-form-h">
+        <h2 id="plan-form-h">Your trip</h2>
+        <form class="form" id="plan-form" action="/api/plan-day" method="post" novalidate>
+          <div class="field">
+            <label for="pl-date">Date of the trip <span class="req" aria-hidden="true">*</span></label><input id="pl-date" name="date" type="date" required aria-describedby="pl-date-err" min="2026-01-01" max="2027-12-31">
+            <p class="err" id="pl-date-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="pl-station">Arriving by train at</label><select id="pl-station" name="station"><option value="beroun" selected>Beroun</option><option value="karlstejn">Karlštejn</option><option value="srbsko">Srbsko</option><option value="nizbor">Nižbor</option></select>
+            <p class="hint">Trains from Praha hl. n. (line S7 or R) arrive about 9:00.</p>
+          </div>
+          <fieldset class="field">
+            <legend>What do you enjoy?</legend>
+            <ul class="inline-checks">
+              <li><label><input type="checkbox" name="interests" value="wine"> Wine</label></li>
+              <li><label><input type="checkbox" name="interests" value="dairy" checked> Dairy</label></li>
+              <li><label><input type="checkbox" name="interests" value="crafts"> Crafts</label></li>
+              <li><label><input type="checkbox" name="interests" value="bakery"> Bakery</label></li>
+              <li><label><input type="checkbox" name="interests" value="nature" checked> Nature and sights</label></li>
+            </ul>
+          </fieldset>
+          <div class="field"><label for="pl-length">Length</label><select id="pl-length" name="length"><option value="full">Full day</option><option value="half">Half day (morning)</option></select></div>
+          <div class="field">
+            <label for="pl-wishes">Anything we should know?</label>
+            <p class="hint" id="pl-wishes-hint">For example travelling with children, no alcohol or plenty of walking.</p>
+            <textarea id="pl-wishes" name="wishes" rows="4" aria-describedby="pl-wishes-hint pl-wishes-err"></textarea>
+            <p class="err" id="pl-wishes-err" hidden></p>
+          </div>
+          <div class="field"><label for="pl-lang">Language of the plan</label><select id="pl-lang" name="language"><option value="en">English</option><option value="cs">Čeština</option></select></div>
+          <div class="plan-actions">
+            <button class="btn" type="submit">Plan my day</button>
+          </div>
+        </form>
+      </section>
+      <section class="plan-out" aria-labelledby="plan-out-h">
+        <h2 id="plan-out-h" class="visually-hidden">Your plan</h2>
+        <div class="glass box plan-intro" data-intro>
+          <h3>Your day, made simple</h3>
+          <ul class="ticks">
+            <li><b>Open on your date.</b> Only farm shops, cellars, markets and sights that welcome visitors that day.</li>
+            <li><b>Easy to reach.</b> Stops close to the station, with walking and bus times between them.</li>
+            <li><b>Truly local.</b> Every stop is a producer or event listed on Berounsko Hub.</li>
+          </ul>
+        </div>
+        <section class="glass box plan-progress" aria-labelledby="progress-h" data-progress hidden>
+          <h3 id="progress-h">Preparing your plan</h3>
+          <ol class="agent-steps" data-steps>
+            <li data-step="intent">Reading your wishes <span class="state">waiting</span></li>
+            <li data-step="retrieval">Finding places open on your date <span class="state">waiting</span></li>
+            <li data-step="planner">Building your timetable <span class="state">waiting</span></li>
+            <li data-step="checker">Checking opening hours and travel times <span class="state">waiting</span></li>
+            <li data-step="writer">Writing your summary <span class="state">waiting</span></li>
+          </ol>
+        </section>
+        <p class="small plan-status" role="status" aria-live="polite" data-status></p>
+        <div class="glass box result" data-result hidden tabindex="-1"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap foot-row">
+      <p class="small">© 2026 Berounsko Hub · Local food &amp; craft from the Beroun region · <a href="../pages/contact-about.html">Contact</a> · <a href="../pages/privacy.html">Privacy policy</a></p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="../pages/products.html">Products</a></li>
+          <li><a href="../pages/producer.html">Producers</a></li>
+          <li><a href="../pages/events.html">Events</a></li>
+          <li><a href="../pages/contact-about.html">Contact Us</a></li>
+          <li><a href="../pages/plan.html">Plan my day</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+  <nav class="bottom-nav" aria-label="Quick">
+    <ul>
+      <li><a href="../index.html"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a></li>
+      <li><a href="../pages/products.html"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Products</span></a></li>
+      <li><a href="../pages/producer.html"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Producers</span></a></li>
+      <li><a href="../pages/events.html"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Events</span></a></li>
+      <li><a href="../pages/contact-about.html"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Contact Us</span></a></li>
+    </ul>
+  </nav>
+  <button type="button" class="assistant-btn" aria-expanded="false" aria-controls="assistant-panel" hidden><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Ask the hub</span></button>
+</body>
+</html>

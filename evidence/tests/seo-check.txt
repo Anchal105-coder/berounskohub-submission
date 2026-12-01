@@ -1,0 +1,20 @@
+SEO check of 18 pages
+404.html                                 lang=en  JSON-LD blocks=0  in sitemap=no  OK
+index.html                               lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/contact-about.html                 lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/events.html                        lang=en  JSON-LD blocks=7  in sitemap=yes  OK
+pages/index-cs.html                      lang=cs  JSON-LD blocks=2  in sitemap=yes  OK
+pages/plan.html                          lang=en  JSON-LD blocks=1  in sitemap=yes  OK
+pages/privacy.html                       lang=en  JSON-LD blocks=1  in sitemap=yes  OK
+pages/producer.html                      lang=en  JSON-LD blocks=1  in sitemap=yes  OK
+pages/producers/producer-bakery.html     lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/producers/producer-cellar.html     lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/producers/producer-ceramics.html   lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/producers/producer-farma.html      lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/producers/producer-hostim.html     lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/producers/producer-keramika.html   lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/producers/producer-statek.html     lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/producers/producer-vineyard.html   lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/products.html                      lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+pages/register.html                      lang=en  JSON-LD blocks=2  in sitemap=yes  OK
+robots.txt has a Sitemap line: True

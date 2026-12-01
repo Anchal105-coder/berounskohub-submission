@@ -1,0 +1,11 @@
+{
+  "name": "Berounsko Hub",
+  "short_name": "Berounsko",
+  "description": "Local food and craft from the Beroun region.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#FBFAF7",
+  "theme_color": "#2F4536",
+  "lang": "en",
+  "icons": [{ "src": "/assets/img/brand/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

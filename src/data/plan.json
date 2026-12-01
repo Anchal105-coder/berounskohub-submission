@@ -1,0 +1,454 @@
+{
+  "producers": [
+    {
+      "id": "farma",
+      "name": "Farma Pod Skalou",
+      "kind": "goat farm",
+      "category": "dairy",
+      "village": "Srbsko",
+      "lat": 49.9387,
+      "lng": 14.1357,
+      "days": [
+        4,
+        5,
+        6
+      ],
+      "open": "09:00",
+      "close": "17:00",
+      "url": "/pages/producers/producer-farma.html",
+      "products": [
+        "Fresh goat cheese & tvaroh",
+        "Goat milk"
+      ]
+    },
+    {
+      "id": "cellar",
+      "name": "Sklípek U Berounky",
+      "kind": "wine cellar",
+      "category": "wine",
+      "village": "Karlštejn",
+      "lat": 49.9339,
+      "lng": 14.188,
+      "days": [
+        5,
+        6
+      ],
+      "open": "12:00",
+      "close": "18:00",
+      "url": "/pages/producers/producer-cellar.html",
+      "products": [
+        "Barrel-aged white wine",
+        "Karlštejn rosé"
+      ]
+    },
+    {
+      "id": "bakery",
+      "name": "Pekárna Kvásek",
+      "kind": "sourdough bakery",
+      "category": "bakery",
+      "village": "Beroun",
+      "lat": 49.9636,
+      "lng": 14.0705,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "open": "07:00",
+      "close": "14:00",
+      "url": "/pages/producers/producer-bakery.html",
+      "products": [
+        "Rye sourdough loaf",
+        "Sourdough breakfast box"
+      ]
+    },
+    {
+      "id": "ceramics",
+      "name": "Hliněná dílna",
+      "kind": "ceramics studio",
+      "category": "crafts",
+      "village": "Nižbor",
+      "lat": 50.0037,
+      "lng": 13.9997,
+      "days": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "open": "10:00",
+      "close": "18:00",
+      "url": "/pages/producers/producer-ceramics.html",
+      "products": [
+        "Hand-shaped clay bowl",
+        "Handmade ceramic mugs"
+      ]
+    },
+    {
+      "id": "vineyard",
+      "name": "Vinice Na Stráni",
+      "kind": "family vineyard",
+      "category": "wine",
+      "village": "Tetín",
+      "lat": 49.9496,
+      "lng": 14.1015,
+      "days": [
+        4,
+        5,
+        6
+      ],
+      "open": "10:00",
+      "close": "17:00",
+      "url": "/pages/producers/producer-vineyard.html",
+      "products": [
+        "Red wine, dry"
+      ]
+    },
+    {
+      "id": "statek",
+      "name": "Statek Koněprusy",
+      "kind": "family dairy farm",
+      "category": "dairy",
+      "village": "Koněprusy",
+      "lat": 49.9206,
+      "lng": 14.0679,
+      "days": [
+        3,
+        4,
+        5
+      ],
+      "open": "08:00",
+      "close": "16:00",
+      "url": "/pages/producers/producer-statek.html",
+      "products": [
+        "Farmhouse cheese selection"
+      ]
+    },
+    {
+      "id": "keramika",
+      "name": "Keramika U Brány",
+      "kind": "pottery studio",
+      "category": "crafts",
+      "village": "Beroun",
+      "lat": 49.964,
+      "lng": 14.069,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "open": "10:00",
+      "close": "18:00",
+      "url": "/pages/producers/producer-keramika.html",
+      "products": [
+        "Stoneware mug"
+      ]
+    },
+    {
+      "id": "hostim",
+      "name": "Domácí pekárna Hostim",
+      "kind": "village bakery",
+      "category": "bakery",
+      "village": "Beroun-Hostim",
+      "lat": 49.9611,
+      "lng": 14.136,
+      "days": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "open": "07:00",
+      "close": "13:00",
+      "url": "/pages/producers/producer-hostim.html",
+      "products": [
+        "Seeded country loaf"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "farmers-market",
+      "name": "Farmers’ market on Husovo náměstí",
+      "type": "Market",
+      "village": "Beroun",
+      "start": "2026-03-07",
+      "end": "2026-12-19",
+      "weekdays": [
+        5
+      ],
+      "open": "08:00",
+      "close": "12:00",
+      "url": "/pages/events.html#farmers-market",
+      "category": "market"
+    },
+    {
+      "id": "crafts-popup",
+      "name": "Local crafts pop-up shop",
+      "type": "Exhibition",
+      "village": "Beroun",
+      "start": "2026-11-06",
+      "end": "2026-12-23",
+      "weekdays": [
+        4,
+        5,
+        6
+      ],
+      "open": "10:00",
+      "close": "18:00",
+      "url": "/pages/events.html#crafts-popup",
+      "category": "crafts"
+    },
+    {
+      "id": "open-cellar",
+      "name": "Open cellar day at Sklípek U Berounky",
+      "type": "Tasting",
+      "village": "Karlštejn",
+      "start": "2026-11-28",
+      "end": "2026-11-28",
+      "weekdays": null,
+      "open": "13:00",
+      "close": "19:00",
+      "url": "/pages/events.html#open-cellar",
+      "category": "wine"
+    },
+    {
+      "id": "advent-market",
+      "name": "Advent market on Husovo náměstí",
+      "type": "Market",
+      "village": "Beroun",
+      "start": "2026-11-29",
+      "end": "2026-12-20",
+      "weekdays": [
+        5,
+        6
+      ],
+      "open": "09:00",
+      "close": "18:00",
+      "url": "/pages/events.html#advent-market",
+      "category": "market"
+    },
+    {
+      "id": "pottery-workshop",
+      "name": "Pottery workshop for beginners",
+      "type": "Workshop",
+      "village": "Nižbor",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "weekdays": null,
+      "open": "10:00",
+      "close": "13:00",
+      "url": "/pages/events.html#pottery-workshop",
+      "category": "crafts"
+    },
+    {
+      "id": "kolace-class",
+      "name": "Christmas koláče baking class",
+      "type": "Workshop",
+      "village": "Beroun-Hostim",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "weekdays": null,
+      "open": "09:00",
+      "close": "12:00",
+      "url": "/pages/events.html#kolace-class",
+      "category": "bakery"
+    },
+    {
+      "id": "vinobrani",
+      "name": "Karlštejn wine harvest (vinobraní)",
+      "type": "Festival",
+      "village": "Karlštejn",
+      "start": "2026-09-26",
+      "end": "2026-09-27",
+      "weekdays": null,
+      "open": "10:00",
+      "close": "22:00",
+      "url": "/pages/events.html#vinobrani",
+      "category": "wine"
+    },
+    {
+      "id": "pottery-market",
+      "name": "Autumn pottery market",
+      "type": "Market",
+      "village": "Beroun",
+      "start": "2026-10-03",
+      "end": "2026-10-04",
+      "weekdays": null,
+      "open": "09:00",
+      "close": "18:00",
+      "url": "/pages/events.html#pottery-market",
+      "category": "crafts"
+    },
+    {
+      "id": "cheese-wine",
+      "name": "Cheese & wine evening",
+      "type": "Tasting",
+      "village": "Tetín",
+      "start": "2026-10-17",
+      "end": "2026-10-17",
+      "weekdays": null,
+      "open": "18:00",
+      "close": "21:00",
+      "url": "/pages/events.html#cheese-wine",
+      "category": "wine"
+    }
+  ],
+  "places": [
+    {
+      "id": "karlstejn-castle",
+      "name": "Karlštejn Castle",
+      "lat": 49.939,
+      "lng": 14.1883,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "open": "10:00",
+      "close": "15:00",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "note": "Guided tours, the winter season has shorter hours."
+    },
+    {
+      "id": "koneprusy-caves",
+      "name": "Koněprusy Caves",
+      "lat": 49.9183,
+      "lng": 14.0686,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "open": "09:00",
+      "close": "16:00",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "Open April to October only."
+    },
+    {
+      "id": "velka-amerika",
+      "name": "Velká Amerika quarry",
+      "lat": 49.9606,
+      "lng": 14.1938,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "open": "08:00",
+      "close": "16:30",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "note": "Viewpoint on a walking trail, go in daylight."
+    },
+    {
+      "id": "karst-museum",
+      "name": "Museum of the Bohemian Karst",
+      "lat": 49.9638,
+      "lng": 14.0721,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "open": "09:00",
+      "close": "17:00",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "note": "Geology, fossils and local history on Husovo náměstí."
+    }
+  ],
+  "stations": [
+    {
+      "id": "beroun",
+      "name": "Beroun",
+      "lat": 49.9585,
+      "lng": 14.0735,
+      "arrive": "09:05"
+    },
+    {
+      "id": "karlstejn",
+      "name": "Karlštejn",
+      "lat": 49.9355,
+      "lng": 14.1785,
+      "arrive": "09:00"
+    },
+    {
+      "id": "srbsko",
+      "name": "Srbsko",
+      "lat": 49.9386,
+      "lng": 14.1361,
+      "arrive": "08:55"
+    },
+    {
+      "id": "nizbor",
+      "name": "Nižbor",
+      "lat": 50.0003,
+      "lng": 13.996,
+      "arrive": "09:25"
+    }
+  ]
+}

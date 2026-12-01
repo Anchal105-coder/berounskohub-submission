@@ -1,0 +1,649 @@
+{
+  "updated": "2026-11-23",
+  "producers": [
+    {
+      "id": "farma",
+      "name": "Farma Pod Skalou",
+      "kind": "goat farm",
+      "category": "Dairy",
+      "village": "Srbsko",
+      "area": "Karlštejn & Srbsko",
+      "sells": "Farm shop, Sat markets",
+      "days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "open": "9:00",
+      "close": "17:00",
+      "shop": "Farm shop",
+      "address": "Pod Skalou 12, 267 18 Srbsko",
+      "travel": "Train to Srbsko (line S7) + 15 min walk",
+      "also": "Beroun farmers’ market",
+      "phone": "+420 311 000 101",
+      "email": "info@farmapodskalou.cz",
+      "about": "We are a small family goat farm under the limestone cliffs of the Český kras. Our herd grazes on the meadows around Srbsko from spring to autumn, and we turn the milk into fresh cheese, tvaroh and spreads by hand, in small batches, a few times a week. Come and say hello to the goats. Visitors are welcome during shop hours.",
+      "url": "/pages/producers/producer-farma.html",
+      "products": [
+        "Fresh goat cheese & tvaroh 120 CZK / 250 g",
+        "Goat milk 45 CZK / 1 l",
+        "Herb cheese spread 95 CZK / 150 g"
+      ]
+    },
+    {
+      "id": "cellar",
+      "name": "Sklípek U Berounky",
+      "kind": "wine cellar",
+      "category": "Wine",
+      "village": "Karlštejn",
+      "area": "Karlštejn & Srbsko",
+      "sells": "Cellar door, tastings",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "open": "12:00",
+      "close": "18:00",
+      "shop": "Cellar door",
+      "address": "Pod Hradem 5, 267 18 Karlštejn",
+      "travel": "Train to Karlštejn (line S7) + 20 min walk",
+      "also": "Tastings by appointment",
+      "phone": "+420 311 000 102",
+      "email": "info@sklipekuberounky.cz",
+      "about": "A small family cellar at the foot of Karlštejn, where we age white and red wines in oak barrels in a cool stone vault. We pour tastings for small groups every weekend and on open cellar days, and we are happy to tell you how each wine was made.",
+      "url": "/pages/producers/producer-cellar.html",
+      "products": [
+        "Barrel-aged white wine 320 CZK / 0.75 l",
+        "Karlštejn rosé 260 CZK / 0.75 l",
+        "Tasting for two (5 wines) 450 CZK"
+      ]
+    },
+    {
+      "id": "bakery",
+      "name": "Pekárna Kvásek",
+      "kind": "sourdough bakery",
+      "category": "Bakery",
+      "village": "Beroun",
+      "area": "Beroun",
+      "sells": "Shop, pick-up box",
+      "days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat"
+      ],
+      "open": "7:00",
+      "close": "14:00",
+      "shop": "Bakery shop",
+      "address": "Plzeňská 18, 266 01 Beroun",
+      "travel": "10 min walk from Beroun station",
+      "also": "Beroun farmers’ market",
+      "phone": "+420 311 000 103",
+      "email": "info@pekarnakvasek.cz",
+      "about": "We bake rye and wheat sourdough every morning from flour milled in Central Bohemia, with long fermentation and nothing added. Buy fresh bread in our shop near the old town, order a breakfast box for the weekend, or find us at the Saturday farmers’ market.",
+      "url": "/pages/producers/producer-bakery.html",
+      "products": [
+        "Rye sourdough loaf 85 CZK / 900 g",
+        "Sourdough breakfast box 390 CZK"
+      ]
+    },
+    {
+      "id": "ceramics",
+      "name": "Hliněná dílna",
+      "kind": "ceramics studio",
+      "category": "Crafts",
+      "village": "Nižbor",
+      "area": "Nižbor & Křivoklátsko",
+      "sells": "Studio, workshops",
+      "days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "open": "10:00",
+      "close": "18:00",
+      "shop": "Studio shop",
+      "address": "Na Výsluní 7, 267 05 Nižbor",
+      "travel": "Train to Nižbor (Beroun to Rakovník line) + 10 min walk",
+      "also": "Crafts pop-up shop, Beroun",
+      "phone": "+420 311 000 104",
+      "email": "info@hlinenadilna.cz",
+      "about": "Our studio in Nižbor makes everyday ceramics by hand: mugs, bowls and plates thrown on the wheel and glazed in calm, earthy colours. Visit the studio shop, or join a beginners’ workshop and take home a piece you made yourself.",
+      "url": "/pages/producers/producer-ceramics.html",
+      "products": [
+        "Hand-shaped clay bowl 450 CZK",
+        "Handmade ceramic mugs from 250 CZK"
+      ]
+    },
+    {
+      "id": "vineyard",
+      "name": "Vinice Na Stráni",
+      "kind": "family vineyard",
+      "category": "Wine",
+      "village": "Tetín",
+      "area": "Tetín & Koněprusy",
+      "sells": "Farm gate, markets",
+      "days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "open": "10:00",
+      "close": "17:00",
+      "shop": "Farm gate",
+      "address": "Na Stráni 3, 266 01 Tetín",
+      "travel": "Bus from Beroun to Tetín + 5 min walk",
+      "also": "Beroun farmers’ market",
+      "phone": "+420 311 000 105",
+      "email": "info@vinicenastrani.cz",
+      "about": "A small family vineyard on the sunny limestone slopes above Tetín. We grow a few rows of red and white grapes, harvest by hand in September and make honest, dry wines in small quantities. Buy at the farm gate or at local markets.",
+      "url": "/pages/producers/producer-vineyard.html",
+      "products": [
+        "Red wine, dry 290 CZK / 0.75 l",
+        "Tasting box (3 bottles) 790 CZK"
+      ]
+    },
+    {
+      "id": "statek",
+      "name": "Statek Koněprusy",
+      "kind": "family dairy farm",
+      "category": "Dairy",
+      "village": "Koněprusy",
+      "area": "Tetín & Koněprusy",
+      "sells": "Farm shop, Sat markets",
+      "days": [
+        "Thu",
+        "Fri",
+        "Sat"
+      ],
+      "open": "8:00",
+      "close": "16:00",
+      "shop": "Farm shop",
+      "address": "Koněprusy 41, 266 01 Koněprusy",
+      "travel": "Bus 637 from Beroun to Koněprusy + 5 min walk",
+      "also": "Beroun farmers’ market",
+      "phone": "+420 311 000 106",
+      "email": "info@statekkoneprusy.cz",
+      "about": "Three generations of our family have farmed the plateau above the Koněprusy caves. Our small herd of Czech Fleckvieh cows grazes the limestone meadows, and we turn the milk into farmhouse cheese, butter and yoghurt in our own dairy next to the barn. On Saturday mornings you are welcome to watch the milking.",
+      "url": "/pages/producers/producer-statek.html",
+      "products": [
+        "Farmhouse cheese selection 160 CZK / 300 g",
+        "Fresh farm milk 35 CZK / 1 l"
+      ]
+    },
+    {
+      "id": "keramika",
+      "name": "Keramika U Brány",
+      "kind": "pottery studio",
+      "category": "Crafts",
+      "village": "Beroun",
+      "area": "Beroun",
+      "sells": "Studio shop, pottery courses",
+      "days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat"
+      ],
+      "open": "10:00",
+      "close": "18:00",
+      "shop": "Studio shop",
+      "address": "Plzeňská 5, 266 01 Beroun",
+      "travel": "5 min walk from Beroun station",
+      "also": "Beroun pottery markets (spring and autumn)",
+      "phone": "+420 311 000 107",
+      "email": "studio@keramikaubrany.cz",
+      "about": "Beroun has been a potters’ town since the 16th century, and our studio next to the Plzeňská brána carries the tradition on. We throw mugs, bowls and vases on the wheel, glaze them in earthy local tones and fire everything in our own kiln. Watch us work through the shop window, or book an evening course and make your own piece.",
+      "url": "/pages/producers/producer-keramika.html",
+      "products": [
+        "Stoneware mug 320 CZK",
+        "Pottery course, 3 evenings 1 890 CZK"
+      ]
+    },
+    {
+      "id": "hostim",
+      "name": "Domácí pekárna Hostim",
+      "kind": "village bakery",
+      "category": "Bakery",
+      "village": "Beroun-Hostim",
+      "area": "Beroun",
+      "sells": "Bakery shop, pick-up box",
+      "days": [
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "open": "7:00",
+      "close": "13:00",
+      "shop": "Bakery shop",
+      "address": "Hostim 18, 266 01 Beroun",
+      "travel": "Bus 625 to Beroun-Hostim, or 25 min walk from Beroun station",
+      "also": "Beroun farmers’ market",
+      "phone": "+420 311 000 108",
+      "email": "objednavky@pekarnahostim.cz",
+      "about": "We bake in a wood-fired oven in Hostim, on the quiet eastern edge of Beroun. Our breads rise slowly overnight on sourdough, and at weekends we make traditional Berounsko wedding koláče with poppy seed, tvaroh and plum jam. Order a pick-up box online and collect it on your way to the hills.",
+      "url": "/pages/producers/producer-hostim.html",
+      "products": [
+        "Seeded country loaf 95 CZK / 800 g",
+        "Weekend breakfast box 420 CZK"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Fresh goat cheese & tvaroh",
+      "price": "120 CZK / 250 g",
+      "producer": "Farma Pod Skalou",
+      "village": "Srbsko",
+      "category": "Dairy",
+      "buy": [
+        "Farm or workshop shop",
+        "Market stall"
+      ],
+      "url": "/pages/producers/producer-farma.html"
+    },
+    {
+      "name": "Rye sourdough loaf",
+      "price": "85 CZK / 900 g",
+      "producer": "Pekárna Kvásek",
+      "village": "Beroun",
+      "category": "Bakery",
+      "buy": [
+        "Farm or workshop shop",
+        "Market stall",
+        "Pick-up box"
+      ],
+      "url": "/pages/producers/producer-bakery.html"
+    },
+    {
+      "name": "Red wine, dry",
+      "price": "290 CZK / 0.75 l",
+      "producer": "Vinice Na Stráni",
+      "village": "Tetín",
+      "category": "Wine",
+      "buy": [
+        "Farm or workshop shop",
+        "Market stall"
+      ],
+      "url": "/pages/producers/producer-vineyard.html"
+    },
+    {
+      "name": "Hand-shaped clay bowl",
+      "price": "450 CZK",
+      "producer": "Hliněná dílna",
+      "village": "Nižbor",
+      "category": "Crafts",
+      "buy": [
+        "Farm or workshop shop"
+      ],
+      "url": "/pages/producers/producer-ceramics.html"
+    },
+    {
+      "name": "Goat milk",
+      "price": "45 CZK / 1 l",
+      "producer": "Farma Pod Skalou",
+      "village": "Srbsko",
+      "category": "Dairy",
+      "buy": [
+        "Farm or workshop shop",
+        "Market stall"
+      ],
+      "url": "/pages/producers/producer-farma.html"
+    },
+    {
+      "name": "Barrel-aged white wine",
+      "price": "320 CZK / 0.75 l",
+      "producer": "Sklípek U Berounky",
+      "village": "Karlštejn",
+      "category": "Wine",
+      "buy": [
+        "Farm or workshop shop"
+      ],
+      "url": "/pages/producers/producer-cellar.html"
+    },
+    {
+      "name": "Sourdough breakfast box",
+      "price": "390 CZK",
+      "producer": "Pekárna Kvásek",
+      "village": "Beroun",
+      "category": "Bakery",
+      "buy": [
+        "Farm or workshop shop",
+        "Market stall",
+        "Pick-up box"
+      ],
+      "url": "/pages/producers/producer-bakery.html"
+    },
+    {
+      "name": "Handmade ceramic mugs",
+      "price": "from 250 CZK",
+      "producer": "Hliněná dílna",
+      "village": "Nižbor",
+      "category": "Crafts",
+      "buy": [
+        "Farm or workshop shop"
+      ],
+      "url": "/pages/producers/producer-ceramics.html"
+    },
+    {
+      "name": "Farmhouse cheese selection",
+      "price": "160 CZK / 300 g",
+      "producer": "Statek Koněprusy",
+      "village": "Koněprusy",
+      "category": "Dairy",
+      "buy": [
+        "Farm or workshop shop",
+        "Market stall"
+      ],
+      "url": "/pages/producers/producer-statek.html"
+    },
+    {
+      "name": "Karlštejn rosé",
+      "price": "260 CZK / 0.75 l",
+      "producer": "Sklípek U Berounky",
+      "village": "Karlštejn",
+      "category": "Wine",
+      "buy": [
+        "Farm or workshop shop"
+      ],
+      "url": "/pages/producers/producer-cellar.html"
+    },
+    {
+      "name": "Stoneware mug",
+      "price": "320 CZK",
+      "producer": "Keramika U Brány",
+      "village": "Beroun",
+      "category": "Crafts",
+      "buy": [
+        "Farm or workshop shop"
+      ],
+      "url": "/pages/producers/producer-keramika.html"
+    },
+    {
+      "name": "Seeded country loaf",
+      "price": "95 CZK / 800 g",
+      "producer": "Domácí pekárna Hostim",
+      "village": "Beroun-Hostim",
+      "category": "Bakery",
+      "buy": [
+        "Farm or workshop shop",
+        "Market stall",
+        "Pick-up box"
+      ],
+      "url": "/pages/producers/producer-hostim.html"
+    }
+  ],
+  "events": [
+    {
+      "id": "farmers-market",
+      "title": "Farmers’ market on Husovo náměstí",
+      "type": "Market",
+      "place": "Beroun",
+      "venue": "Husovo náměstí, Beroun",
+      "when": "every Saturday, 8:00-12:00",
+      "start": "2026-03-07",
+      "end": "2026-12-19",
+      "weekdays": [
+        5
+      ],
+      "time": [
+        "08:00",
+        "12:00"
+      ],
+      "info": "Farma Pod Skalou, Pekárna Kvásek and other producers sell here",
+      "url": "/pages/events.html#farmers-market"
+    },
+    {
+      "id": "crafts-popup",
+      "title": "Local crafts pop-up shop",
+      "type": "Exhibition",
+      "place": "Beroun",
+      "venue": "Městské informační centrum, Husovo náměstí, Beroun",
+      "when": "Fri-Sun 10:00-18:00, until 23 Dec",
+      "start": "2026-11-06",
+      "end": "2026-12-23",
+      "weekdays": [
+        4,
+        5,
+        6
+      ],
+      "time": [
+        "10:00",
+        "18:00"
+      ],
+      "info": "Ceramics and crafts from local studios",
+      "url": "/pages/events.html#crafts-popup"
+    },
+    {
+      "id": "open-cellar",
+      "title": "Open cellar day at Sklípek U Berounky",
+      "type": "Tasting",
+      "place": "Karlštejn",
+      "venue": "Sklípek U Berounky, Pod Hradem 5, Karlštejn",
+      "when": "Sat 28 Nov, 13:00-19:00",
+      "start": "2026-11-28",
+      "end": "2026-11-28",
+      "weekdays": null,
+      "time": [
+        "13:00",
+        "19:00"
+      ],
+      "info": "Tastings of barrel-aged white and rosé",
+      "url": "/pages/events.html#open-cellar"
+    },
+    {
+      "id": "advent-market",
+      "title": "Advent market on Husovo náměstí",
+      "type": "Market",
+      "place": "Beroun",
+      "venue": "Husovo náměstí, Beroun",
+      "when": "weekends 29 Nov-20 Dec, 9:00-18:00",
+      "start": "2026-11-29",
+      "end": "2026-12-20",
+      "weekdays": [
+        5,
+        6
+      ],
+      "time": [
+        "09:00",
+        "18:00"
+      ],
+      "info": "Ceramics, bakers and winemakers from the district",
+      "url": "/pages/events.html#advent-market"
+    },
+    {
+      "id": "pottery-workshop",
+      "title": "Pottery workshop for beginners",
+      "type": "Workshop",
+      "place": "Nižbor",
+      "venue": "Hliněná dílna, Na Výsluní 7, Nižbor",
+      "when": "Sun 6 Dec, 10:00-13:00",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "weekdays": null,
+      "time": [
+        "10:00",
+        "13:00"
+      ],
+      "info": "650 CZK including clay and firing",
+      "url": "/pages/events.html#pottery-workshop"
+    },
+    {
+      "id": "kolace-class",
+      "title": "Christmas koláče baking class",
+      "type": "Workshop",
+      "place": "Beroun-Hostim",
+      "venue": "Domácí pekárna Hostim, Hostim 18, Beroun",
+      "when": "Sat 12 Dec, 9:00-12:00",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "weekdays": null,
+      "time": [
+        "09:00",
+        "12:00"
+      ],
+      "info": "Bake traditional Berounsko koláče",
+      "url": "/pages/events.html#kolace-class"
+    },
+    {
+      "id": "vinobrani",
+      "title": "Karlštejn wine harvest (vinobraní)",
+      "type": "Festival",
+      "place": "Karlštejn",
+      "venue": "Karlštejn village",
+      "when": "26-27 Sep 2026",
+      "start": "2026-09-26",
+      "end": "2026-09-27",
+      "weekdays": null,
+      "time": [
+        "10:00",
+        "22:00"
+      ],
+      "info": "Wine, music and a historic procession",
+      "url": "/pages/events.html#vinobrani"
+    },
+    {
+      "id": "pottery-market",
+      "title": "Autumn pottery market",
+      "type": "Market",
+      "place": "Beroun",
+      "venue": "Husovo náměstí, Beroun",
+      "when": "3-4 Oct 2026",
+      "start": "2026-10-03",
+      "end": "2026-10-04",
+      "weekdays": null,
+      "time": [
+        "09:00",
+        "18:00"
+      ],
+      "info": "Potters from all over Bohemia",
+      "url": "/pages/events.html#pottery-market"
+    },
+    {
+      "id": "cheese-wine",
+      "title": "Cheese & wine evening",
+      "type": "Tasting",
+      "place": "Tetín",
+      "venue": "Vinice Na Stráni, Na Stráni 3, Tetín",
+      "when": "Sat 17 Oct 2026, 18:00-21:00",
+      "start": "2026-10-17",
+      "end": "2026-10-17",
+      "weekdays": null,
+      "time": [
+        "18:00",
+        "21:00"
+      ],
+      "info": "Local cheese with Tetín wines",
+      "url": "/pages/events.html#cheese-wine"
+    }
+  ],
+  "places": [
+    {
+      "name": "Karlštejn Castle",
+      "text": "The Gothic castle of Charles IV, a short train ride from Beroun. Guided tours run all year.",
+      "url": "/pages/contact-about.html#near-h"
+    },
+    {
+      "name": "Koněprusy Caves",
+      "text": "The largest cave system in Bohemia, with three levels of passages. Open April to October.",
+      "url": "/pages/contact-about.html#near-h"
+    },
+    {
+      "name": "Velká Amerika",
+      "text": "A dramatic flooded limestone quarry, an easy walk from the village of Mořina.",
+      "url": "/pages/contact-about.html#near-h"
+    },
+    {
+      "name": "Museum of the Bohemian Karst",
+      "text": "Geology, fossils and local history on Husovo náměstí in the centre of Beroun.",
+      "url": "/pages/contact-about.html#near-h"
+    }
+  ],
+  "faq": [
+    {
+      "q": "payment cash card qr pay",
+      "a": "Small producers often take cash or QR payment only, so bring some cash.",
+      "url": "/pages/producer.html"
+    },
+    {
+      "q": "train trains bus transport get there prague s7 station travel",
+      "a": "The S7 train from Praha hl. n. and Smíchov stops at Karlštejn, Srbsko and Beroun, about 45 minutes. Most producers are a short walk or bike ride from a station. Each producer profile says how to get there.",
+      "url": "/pages/producer.html"
+    },
+    {
+      "q": "register join list business producer farm add my",
+      "a": "Producers from the Beroun district can register for free with the Register your business form. The web editor checks every listing before it goes live.",
+      "url": "/pages/register.html"
+    },
+    {
+      "q": "contact email phone write team question",
+      "a": "You can write to hello@berounskohub.cz, call +420 311 000 100 or use the contact form on the Contact Us page. The team usually replies within two working days.",
+      "url": "/pages/contact-about.html#contact"
+    },
+    {
+      "q": "event add suggest request market workshop organiser",
+      "a": "Organisers can send a market or workshop with the Request addition form on the Events page. The web editor reviews it before it appears in the calendar.",
+      "url": "/pages/events.html#request"
+    },
+    {
+      "q": "plan day trip itinerary",
+      "a": "The Plan my day page builds a timetable for your trip from the producers, events and sights that are open on your date.",
+      "url": "/pages/plan.html"
+    },
+    {
+      "q": "bag jar refill bring",
+      "a": "Bring your own bag or jars. Many producers refill them.",
+      "url": "/pages/producer.html"
+    },
+    {
+      "q": "what is hub about who sell buy online order",
+      "a": "Berounsko Hub is a guide to small producers in the Beroun district. It does not sell anything itself, every purchase goes directly to the people who make it.",
+      "url": "/pages/contact-about.html#story"
+    },
+    {
+      "q": "student project real teaching",
+      "a": "This website is a student project of ČZU Prague made for teaching only. The businesses, prices and events are examples.",
+      "url": "/index.html"
+    },
+    {
+      "q": "privacy data gdpr cookies",
+      "a": "The privacy policy explains which data the forms collect and which outside services are used.",
+      "url": "/pages/privacy.html"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Home",
+      "url": "/index.html"
+    },
+    {
+      "title": "Products",
+      "url": "/pages/products.html"
+    },
+    {
+      "title": "Producers",
+      "url": "/pages/producer.html"
+    },
+    {
+      "title": "Events",
+      "url": "/pages/events.html"
+    },
+    {
+      "title": "Contact Us",
+      "url": "/pages/contact-about.html"
+    },
+    {
+      "title": "Plan my day",
+      "url": "/pages/plan.html"
+    },
+    {
+      "title": "Privacy policy",
+      "url": "/pages/privacy.html"
+    }
+  ]
+}

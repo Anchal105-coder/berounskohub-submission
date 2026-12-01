@@ -1,0 +1,6 @@
+# Berounsko Hub - student project
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.berounskohub.cz/sitemap.xml

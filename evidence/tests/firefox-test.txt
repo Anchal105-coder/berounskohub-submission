@@ -1,0 +1,52 @@
+Firefox test, 2026-12-01, headless Firefox 161.0
+
+1. Console errors and horizontal scrolling (320px and 1280px)
+   320px index.html: console errors 0, horizontal overflow 0px
+   320px pages/index-cs.html: console errors 0, horizontal overflow 0px
+   320px pages/products.html: console errors 0, horizontal overflow 0px
+   320px pages/producer.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-farma.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-cellar.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-bakery.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-ceramics.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-vineyard.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-statek.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-keramika.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-hostim.html: console errors 0, horizontal overflow 0px
+   320px pages/events.html: console errors 0, horizontal overflow 0px
+   320px pages/contact-about.html: console errors 0, horizontal overflow 0px
+   320px pages/register.html: console errors 0, horizontal overflow 0px
+   320px pages/plan.html: console errors 0, horizontal overflow 0px
+   320px pages/privacy.html: console errors 0, horizontal overflow 0px
+   320px 404.html: console errors 0, horizontal overflow 0px
+   1280px index.html: console errors 0, horizontal overflow 0px
+   1280px pages/index-cs.html: console errors 0, horizontal overflow 0px
+   1280px pages/products.html: console errors 0, horizontal overflow 0px
+   1280px pages/producer.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-farma.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-cellar.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-bakery.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-ceramics.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-vineyard.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-statek.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-keramika.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-hostim.html: console errors 0, horizontal overflow 0px
+   1280px pages/events.html: console errors 0, horizontal overflow 0px
+   1280px pages/contact-about.html: console errors 0, horizontal overflow 0px
+   1280px pages/register.html: console errors 0, horizontal overflow 0px
+   1280px pages/plan.html: console errors 0, horizontal overflow 0px
+   1280px pages/privacy.html: console errors 0, horizontal overflow 0px
+   1280px 404.html: console errors 0, horizontal overflow 0px
+
+   web fonts loaded on the home page: 7
+
+2. Main flows
+   home: featured products 4, featured events 3
+   menu at 800px opens: true
+   products ?cat=wine&q=red: 1 product shown
+   producers: 8 producers shown
+   profile: products 3, opening hours days 7, header visible visible
+   events deep link selects: tab-past, calendar days with events: 9
+   contact form dialog: true, Thank you!
+   plan: Your plan is ready. stops 4
+   assistant answer links: 1

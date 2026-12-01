@@ -1,0 +1,44 @@
+AI test, 2026-12-01, headless Chrome. Google is replaced by a local stand-in.
+
+Server with a key
+PASS  server says AI is available
+PASS  terminal says AI is on
+PASS  assistant panel has no key field or AI settings
+PASS  assistant answers with AI at once  [Assistant, Stand-in AI answer.Farma Pod SkalouAnswered with AI from Berounsko Hub listings]
+PASS  server sends its key to Google
+PASS  Plan my day uses the AI agents  [4 calls, status "Your plan is ready."]
+PASS  the page never sends or receives the key  [7 requests checked]
+PASS  no served file contains the key
+PASS  the .env file is not served: /.env  [404]
+PASS  the .env file is not served: /../.env  [404]
+PASS  the .env file is not served: /%2e%2e/.env  [404]
+PASS  the .env file is not served: /..%2f.env  [404]
+
+When Google has a problem
+PASS  missing model: the next one answers  [gemini-3.5-flash-lite, gemini-flash-lite-latest]
+PASS  quota used up: all models tried, answer from the listings  [4 calls]
+PASS  wrong key: answer from the listings, no technical message for the visitor
+PASS  wrong key: the reason is shown in the server terminal, without the key
+PASS  Plan my day falls back to the rule-based plan  [The AI planner is not available right now. Here is a plan based on opening hours and travel times instead.]
+
+Only this website may use the key
+PASS  request from another website is refused  [403]
+PASS  plain form request is refused  [403]
+PASS  other host name is refused  [403]
+PASS  too large request is refused  [413]
+PASS  not JSON is refused  [400]
+PASS  missing fields is refused  [400]
+PASS  refused requests never reach Google  [0 calls]
+PASS  POST to another address is not found
+PASS  same website is accepted
+
+Server without a key
+PASS  server says AI is not available
+PASS  terminal says AI is off
+PASS  assistant answers from the listings
+PASS  Plan my day makes a rule-based plan  [Your plan is ready.]
+PASS  no console errors  [0]
+PASS  a direct request answers 503
+PASS  nothing was sent to Google
+
+Failed checks: 0

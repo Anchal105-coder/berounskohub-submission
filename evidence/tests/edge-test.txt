@@ -1,0 +1,138 @@
+Functional test, 2026-12-01, headless Microsoft Edge 158.0.0.0, http://127.0.0.1:8014/
+
+1. Console errors and horizontal scrolling (320px and 1280px)
+   320px index.html: console errors 0, horizontal overflow 0px
+   320px pages/index-cs.html: console errors 0, horizontal overflow 0px
+   320px pages/products.html: console errors 0, horizontal overflow 0px
+   320px pages/producer.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-farma.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-cellar.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-bakery.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-ceramics.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-vineyard.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-statek.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-keramika.html: console errors 0, horizontal overflow 0px
+   320px pages/producers/producer-hostim.html: console errors 0, horizontal overflow 0px
+   320px pages/events.html: console errors 0, horizontal overflow 0px
+   320px pages/contact-about.html: console errors 0, horizontal overflow 0px
+   320px pages/register.html: console errors 0, horizontal overflow 0px
+   320px pages/plan.html: console errors 0, horizontal overflow 0px
+   320px pages/privacy.html: console errors 0, horizontal overflow 0px
+   320px 404.html: console errors 0, horizontal overflow 0px
+   1280px index.html: console errors 0, horizontal overflow 0px
+   1280px pages/index-cs.html: console errors 0, horizontal overflow 0px
+   1280px pages/products.html: console errors 0, horizontal overflow 0px
+   1280px pages/producer.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-farma.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-cellar.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-bakery.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-ceramics.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-vineyard.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-statek.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-keramika.html: console errors 0, horizontal overflow 0px
+   1280px pages/producers/producer-hostim.html: console errors 0, horizontal overflow 0px
+   1280px pages/events.html: console errors 0, horizontal overflow 0px
+   1280px pages/contact-about.html: console errors 0, horizontal overflow 0px
+   1280px pages/register.html: console errors 0, horizontal overflow 0px
+   1280px pages/plan.html: console errors 0, horizontal overflow 0px
+   1280px pages/privacy.html: console errors 0, horizontal overflow 0px
+   1280px 404.html: console errors 0, horizontal overflow 0px
+
+2. Product list from data/products.json
+   cards: 12, count: "12 products shown"
+   ?cat=wine&q=red: "1 product shown"
+   empty state for ?q=zzzz visible: true
+
+3. Error states (JSON blocked in the browser)
+   products: error box visible true, count: "Products could not be loaded."
+   calendar: "The calendar could not be loaded. All events are listed in the tabs."
+
+4. Calendar from data/events.json
+   days with events this month: 9, selected day: "Saturday 5 December"
+
+5. Contact form (validation, JSON to the mock endpoint, success and error)
+   empty submit, error messages shown: 3
+   valid submit, button while sending: "Sending…"
+   dialog open: true, title: "Thank you!"
+   server error, title: "Sorry!", text: "The message could not be sent. Please try again later or write to hello@berounskohub.cz."
+   registration page, empty submit, error messages shown: 4
+   registration page, valid submit, dialog title: "Thank you!"
+
+6. Chat assistant (data from data/assistant.json, AI off)
+   answer: "Farma Pod Skalou is a goat farm in Srbsko (Dairy). Farm shop open Fri, Sat, Sun 9:00-17:00. Address …"
+   links: 1
+
+7. Plan my day (data from data/plan.json, AI off)
+   status: "Your plan is ready.", stops: 4
+
+8. Lists loaded from JSON: producers, events and home pages
+   producers: cards 8, count "8 producers shown"
+   events: ongoing 3, past 4, future 2
+   events.html#vinobrani selects tab: tab-past
+   index.html: this week 3, products 4, events 3, first product "Fresh goat cheese & tvaroh"
+   pages/index-cs.html: this week 3, products 4, events 3, first product "Čerstvý kozí sýr a tvaroh"
+   producers map pins 8, next market "Farmers’ market, Husovo náměstí"
+
+8b. Producer profiles built from data/producers.json
+   producer-farma.html: h1 "Farma Pod Skalou", tags 3, products 3, opening hours days 7, today marked 1, facts 4, directions "https://mapy.cz/zakladni?q=Pod+Skalou+12,+267+18+Srbsko"
+   producer-cellar.html: h1 "Sklípek U Berounky", tags 3, products 3, opening hours days 7, today marked 1, facts 4, directions "https://mapy.cz/zakladni?q=Pod+Hradem+5,+267+18+Karlštejn"
+   producer-bakery.html: h1 "Pekárna Kvásek", tags 3, products 2, opening hours days 7, today marked 1, facts 4, directions "https://mapy.cz/zakladni?q=Plzeňská+18,+266+01+Beroun"
+   producer-ceramics.html: h1 "Hliněná dílna", tags 3, products 2, opening hours days 7, today marked 1, facts 4, directions "https://mapy.cz/zakladni?q=Na+Výsluní+7,+267+05+Nižbor"
+   producer-vineyard.html: h1 "Vinice Na Stráni", tags 3, products 2, opening hours days 7, today marked 1, facts 4, directions "https://mapy.cz/zakladni?q=Na+Stráni+3,+266+01+Tetín"
+   producer-statek.html: h1 "Statek Koněprusy", tags 3, products 2, opening hours days 7, today marked 1, facts 4, directions "https://mapy.cz/zakladni?q=Koněprusy+41,+266+01+Koněprusy"
+   producer-keramika.html: h1 "Keramika U Brány", tags 3, products 2, opening hours days 7, today marked 1, facts 4, directions "https://mapy.cz/zakladni?q=Plzeňská+5,+266+01+Beroun"
+   producer-hostim.html: h1 "Domácí pekárna Hostim", tags 3, products 2, opening hours days 7, today marked 1, facts 4, directions "https://mapy.cz/zakladni?q=Hostim+18,+266+01+Beroun"
+
+9. Loading failures on these lists
+   pages/producers/producer-farma.html with data blocked: error boxes visible 1, loading text visible 0
+   pages/producer.html with data blocked: error boxes visible 2, loading text visible 0
+   pages/events.html with data blocked: error boxes visible 3, loading text visible 0
+   index.html with data blocked: error boxes visible 3, loading text visible 0
+   "Try again" after the connection returns: events 3
+   profile with data blocked: name still visible true
+   "Try again" on the profile: products 3, header lines 3, error box visible 0
+
+10. Plan my day and assistant send JSON and handle errors
+   plan, wishes "": sent [["planDay",{"date":"2026-12-05","station":"beroun","length":"full","interests":["dairy","nature"],"wishes":"","language":"en"}]]
+      status: "Your plan is ready."
+   plan, wishes "x@fail.test": sent [["planDay",{"date":"2026-12-05","station":"beroun","length":"full","interests":["dairy","nature"],"wishes":"x@fail.test","language":"en"}]]
+      status: "Your request could not be sent. This plan was made in your browser. Your plan is ready."
+   assistant, "city of France": "Assistant, I do not have an answer to that yet. Try another question or write to us.From Berounsko Hub listings"
+   assistant, "x@fail.test": "Assistant, I do not have an answer to that yet. Try another question or write to us.Your question could not be sent, so this answer comes from our listings."
+   assistant sent: [["assistantChat",{"question":"city of France"}],["assistantChat",{"question":"x@fail.test"}]]
+
+11. Visitors are not asked for an AI key
+   key fields or AI settings in the assistant panel: 0
+
+12. Image priority
+   index.html: preload with high priority 1, lazy images 13, lazy without low priority 0, broken images 0
+   pages/index-cs.html: preload with high priority 1, lazy images 13, lazy without low priority 0, broken images 0
+   pages/products.html: preload with high priority 1, lazy images 10, lazy without low priority 0, broken images 0
+   pages/producer.html: preload with high priority 1, lazy images 9, lazy without low priority 0, broken images 0
+   pages/producers/producer-farma.html: preload with high priority 1, lazy images 4, lazy without low priority 0, broken images 0
+   pages/producers/producer-cellar.html: preload with high priority 1, lazy images 4, lazy without low priority 0, broken images 0
+   pages/producers/producer-bakery.html: preload with high priority 1, lazy images 3, lazy without low priority 0, broken images 0
+   pages/producers/producer-ceramics.html: preload with high priority 1, lazy images 3, lazy without low priority 0, broken images 0
+   pages/producers/producer-vineyard.html: preload with high priority 1, lazy images 3, lazy without low priority 0, broken images 0
+   pages/producers/producer-statek.html: preload with high priority 1, lazy images 3, lazy without low priority 0, broken images 0
+   pages/producers/producer-keramika.html: preload with high priority 1, lazy images 3, lazy without low priority 0, broken images 0
+   pages/producers/producer-hostim.html: preload with high priority 1, lazy images 3, lazy without low priority 0, broken images 0
+   pages/events.html: preload with high priority 1, lazy images 9, lazy without low priority 0, broken images 0
+   pages/contact-about.html: preload with high priority 1, lazy images 8, lazy without low priority 0, broken images 0
+   pages/register.html: preload with high priority 1, lazy images 0, lazy without low priority 0, broken images 0
+   pages/plan.html: preload with high priority 1, lazy images 0, lazy without low priority 0, broken images 0
+   pages/privacy.html: preload with high priority 0, lazy images 0, lazy without low priority 0, broken images 0
+   404.html: preload with high priority 0, lazy images 0, lazy without low priority 0, broken images 0
+
+13. Empty data (the browser answers every list file with no items)
+   pages/products.html: "There are no products yet. Please come back soon."
+   pages/producer.html: "There are no producers yet. Please come back soon.", "No market date has been announced yet."
+   pages/producers/producer-farma.html: "The details of this producer are not available yet."
+   pages/events.html: "There are no events yet. Please come back soon.", "There are no events yet. Please come back soon.", "There are no events yet. Please come back soon.", "There are no events yet."
+   index.html: "There are no products yet. Please come back soon.", "There are no events yet. Please come back soon."
+
+14. Without internet access (every address outside this computer is blocked)
+   index.html: heading shown true, fonts loaded true, files loaded from outside 0, other console errors 0
+   pages/events.html: heading shown true, fonts loaded true, files loaded from outside 0, other console errors 0
+   pages/producers/producer-farma.html: heading shown true, fonts loaded true, files loaded from outside 0, other console errors 0
+   pages/plan.html: heading shown true, fonts loaded true, files loaded from outside 0, other console errors 0

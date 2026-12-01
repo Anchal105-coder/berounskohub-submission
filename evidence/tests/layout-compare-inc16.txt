@@ -1,0 +1,14 @@
+Layout comparison for INC-16 (DoD-14), 2026-11-30
+Tools: evidence/tools/style-record.js and style-compare.js (headless Chrome). All computed styles and the box of
+every element, before INC-16 (cards typed in the HTML) and after it (cards built from data), on all 17 pages
+(plus Home with the menu and the assistant open) at 320, 360, 380, 381, 390, 500, 767, 768, 800, 960, 961,
+1100, 1280 and 1440 px. The new hidden loading and error elements and <noscript> are left out of the comparison.
+
+Result
+pages/producer.html@1280  div.wrap@45  box 8.5,421.3,1248,1366.3 -> 8.5,421.3,1248,1366.3  
+pages/producer.html@1280: 1 elements differ
+states compared 262 elements compared 64990 states with differences 1
+
+
+The one differing element has the same box before and after. Recording the unchanged old site twice also
+gave one such difference in this kind of element, so it is recording noise, not a layout change.

@@ -1,0 +1,64 @@
+axe-core accessibility test, 2026-12-01, headless Chrome
+
+axe-core version: 4.14.1
+390px  index.html                                    violations 0, passed rules 47
+390px  pages/index-cs.html                           violations 0, passed rules 47
+390px  pages/products.html                           violations 0, passed rules 49
+390px  pages/producer.html                           violations 0, passed rules 49
+390px  pages/producers/producer-farma.html           violations 0, passed rules 46
+390px  pages/producers/producer-cellar.html          violations 0, passed rules 46
+390px  pages/producers/producer-bakery.html          violations 0, passed rules 46
+390px  pages/producers/producer-ceramics.html        violations 0, passed rules 46
+390px  pages/producers/producer-vineyard.html        violations 0, passed rules 46
+390px  pages/producers/producer-statek.html          violations 0, passed rules 46
+390px  pages/producers/producer-keramika.html        violations 0, passed rules 46
+390px  pages/producers/producer-hostim.html          violations 0, passed rules 46
+390px  pages/events.html                             violations 0, passed rules 56
+390px  pages/contact-about.html                      violations 0, passed rules 44
+390px  pages/register.html                           violations 0, passed rules 45
+390px  pages/plan.html                               violations 0, passed rules 45
+390px  pages/privacy.html                            violations 0, passed rules 40
+390px  404.html                                      violations 0, passed rules 40
+820px  index.html                                    violations 0, passed rules 47
+820px  pages/index-cs.html                           violations 0, passed rules 47
+820px  pages/products.html                           violations 0, passed rules 48
+820px  pages/producer.html                           violations 0, passed rules 49
+820px  pages/producers/producer-farma.html           violations 0, passed rules 46
+820px  pages/producers/producer-cellar.html          violations 0, passed rules 46
+820px  pages/producers/producer-bakery.html          violations 0, passed rules 46
+820px  pages/producers/producer-ceramics.html        violations 0, passed rules 46
+820px  pages/producers/producer-vineyard.html        violations 0, passed rules 46
+820px  pages/producers/producer-statek.html          violations 0, passed rules 46
+820px  pages/producers/producer-keramika.html        violations 0, passed rules 46
+820px  pages/producers/producer-hostim.html          violations 0, passed rules 46
+820px  pages/events.html                             violations 0, passed rules 56
+820px  pages/contact-about.html                      violations 0, passed rules 44
+820px  pages/register.html                           violations 0, passed rules 45
+820px  pages/plan.html                               violations 0, passed rules 45
+820px  pages/privacy.html                            violations 0, passed rules 40
+820px  404.html                                      violations 0, passed rules 40
+1440px  index.html                                   violations 0, passed rules 47
+1440px  pages/index-cs.html                          violations 0, passed rules 47
+1440px  pages/products.html                          violations 0, passed rules 48
+1440px  pages/producer.html                          violations 0, passed rules 49
+1440px  pages/producers/producer-farma.html          violations 0, passed rules 46
+1440px  pages/producers/producer-cellar.html         violations 0, passed rules 46
+1440px  pages/producers/producer-bakery.html         violations 0, passed rules 46
+1440px  pages/producers/producer-ceramics.html       violations 0, passed rules 46
+1440px  pages/producers/producer-vineyard.html       violations 0, passed rules 46
+1440px  pages/producers/producer-statek.html         violations 0, passed rules 46
+1440px  pages/producers/producer-keramika.html       violations 0, passed rules 46
+1440px  pages/producers/producer-hostim.html         violations 0, passed rules 46
+1440px  pages/events.html                            violations 0, passed rules 56
+1440px  pages/contact-about.html                     violations 0, passed rules 44
+1440px  pages/register.html                          violations 0, passed rules 45
+1440px  pages/plan.html                              violations 0, passed rules 45
+1440px  pages/privacy.html                           violations 0, passed rules 40
+1440px  404.html                                     violations 0, passed rules 40
+390px  index.html, menu open                         violations 0, passed rules 47
+1440px  index.html, assistant open with an answer    violations 0, passed rules 50
+390px  contact-about.html, form errors shown         violations 0, passed rules 44
+1440px  contact-about.html, thank-you dialog         violations 0, passed rules 18
+390px  plan.html, plan shown                         violations 0, passed rules 48
+
+TOTAL violations: 0

@@ -1,0 +1,23 @@
+Schema Markup Validator (https://validator.schema.org/validate), 2026-11-30
+Only the JSON-LD blocks of each page were sent.
+
+404.html                                   no JSON-LD
+index.html                                 items 2, errors 0, warnings 0
+pages/contact-about.html                   items 2, errors 0, warnings 0
+pages/events.html                          items 7, errors 0, warnings 0
+pages/index-cs.html                        items 2, errors 0, warnings 0
+pages/plan.html                            items 1, errors 0, warnings 0
+pages/privacy.html                         items 1, errors 0, warnings 0
+pages/producer.html                        items 1, errors 0, warnings 0
+pages/producers/producer-bakery.html       items 2, errors 0, warnings 0
+pages/producers/producer-cellar.html       items 2, errors 0, warnings 0
+pages/producers/producer-ceramics.html     items 2, errors 0, warnings 0
+pages/producers/producer-farma.html        items 2, errors 0, warnings 0
+pages/producers/producer-hostim.html       items 2, errors 0, warnings 0
+pages/producers/producer-keramika.html     items 2, errors 0, warnings 0
+pages/producers/producer-statek.html       items 2, errors 0, warnings 0
+pages/producers/producer-vineyard.html     items 2, errors 0, warnings 0
+pages/products.html                        items 2, errors 0, warnings 0
+pages/register.html                        items 2, errors 0, warnings 0
+
+TOTAL: 36 items, 0 errors, 0 warnings

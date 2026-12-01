@@ -1,0 +1,447 @@
+{
+  "updated": "2026-11-30",
+  "items": [
+    {
+      "id": "farmers-market",
+      "title": "Farmers’ market on Husovo náměstí",
+      "type": "Market",
+      "place": "Beroun",
+      "venue": "Husovo náměstí, Beroun",
+      "start": "2026-03-07",
+      "end": "2026-12-19",
+      "weekdays": [
+        5
+      ],
+      "time": [
+        "08:00",
+        "12:00"
+      ],
+      "image": "/assets/img/places/beroun-market-960.webp",
+      "short": "Farmers’ market",
+      "card": {
+        "tag": "Market",
+        "title": "Farmers’ market on Husovo náměstí",
+        "badge": [
+          "Every",
+          "Sat"
+        ],
+        "when": "every Saturday, 8:00-12:00",
+        "summary": "Farma Pod Skalou, Pekárna Kvásek and other producers sell here",
+        "link": {
+          "url": "/pages/producer.html",
+          "label": "Who’s selling",
+          "hidden": "Farmers’ market"
+        },
+        "from": "2026-03-07T08:00",
+        "to": "2026-12-19T12:00",
+        "photo": {
+          "src": "/assets/img/places/beroun-market-960.webp",
+          "srcset": "/assets/img/places/beroun-market-480.webp 480w, /assets/img/places/beroun-market-720.webp 720w, /assets/img/places/beroun-market-960.webp 960w",
+          "width": 960,
+          "height": 883,
+          "alt": "Market stalls on Husovo náměstí in Beroun"
+        }
+      },
+      "featured": true,
+      "cs": {
+        "tag": "Trh",
+        "title": "Farmářský trh na Husově náměstí",
+        "badge": [
+          "Každou",
+          "so"
+        ],
+        "when": "každou sobotu 8:00-12:00",
+        "summary": "Prodávají zde Farma Pod Skalou, Pekárna Kvásek a další",
+        "linkLabel": "Kdo prodává"
+      },
+      "nextMarket": {
+        "title": "Farmers’ market, Husovo náměstí",
+        "note": "8:00-12:00 · Farma Pod Skalou and Pekárna Kvásek sell here"
+      }
+    },
+    {
+      "id": "crafts-popup",
+      "title": "Local crafts pop-up shop",
+      "type": "Exhibition",
+      "place": "Beroun",
+      "venue": "Městské informační centrum, Husovo náměstí, Beroun",
+      "start": "2026-11-06",
+      "end": "2026-12-23",
+      "weekdays": [
+        4,
+        5,
+        6
+      ],
+      "time": [
+        "10:00",
+        "18:00"
+      ],
+      "image": "/assets/img/places/beroun-pottery-market-720.webp",
+      "short": "Crafts pop-up shop",
+      "card": {
+        "tag": "Exhibition",
+        "title": "Local crafts pop-up shop",
+        "badge": [
+          "Until",
+          "23.12"
+        ],
+        "when": "Fri-Sun 10:00-18:00, until 23 Dec",
+        "summary": "Ceramics and crafts from local studios",
+        "link": {
+          "url": "/pages/producer.html",
+          "label": "See makers",
+          "hidden": "Crafts pop-up shop"
+        },
+        "from": "2026-11-06T10:00",
+        "to": "2026-12-23T18:00",
+        "photo": {
+          "src": "/assets/img/places/beroun-pottery-market-720.webp",
+          "srcset": "/assets/img/places/beroun-pottery-market-480.webp 480w, /assets/img/places/beroun-pottery-market-720.webp 720w",
+          "width": 720,
+          "height": 960,
+          "alt": "Crafts market stalls on Husovo náměstí in Beroun"
+        }
+      },
+      "cs": {
+        "tag": "Výstava",
+        "title": "Pop-up obchod s místními řemesly",
+        "badge": [
+          "Do",
+          "23. 12."
+        ],
+        "when": "pá-ne 10:00-18:00, do 23. 12.",
+        "summary": "Keramika a řemesla z místních dílen",
+        "linkLabel": "Zobrazit tvůrce"
+      }
+    },
+    {
+      "id": "open-cellar",
+      "title": "Open cellar day at Sklípek U Berounky",
+      "type": "Tasting",
+      "place": "Karlštejn",
+      "venue": "Sklípek U Berounky, Pod Hradem 5, Karlštejn",
+      "start": "2026-11-28",
+      "end": "2026-11-28",
+      "weekdays": null,
+      "time": [
+        "13:00",
+        "19:00"
+      ],
+      "image": "/assets/img/wine/wine-tasting-960.webp",
+      "short": "Open cellar day",
+      "card": {
+        "tag": "Tasting",
+        "title": "Open cellar day at Sklípek U Berounky",
+        "badge": [
+          "Nov",
+          "28"
+        ],
+        "when": "Sat 28 Nov, 13:00-19:00",
+        "summary": "Tastings of barrel-aged white and rosé",
+        "link": {
+          "url": "/pages/producers/producer-cellar.html",
+          "label": "Visit the cellar",
+          "hidden": "Open cellar day"
+        },
+        "from": "2026-11-28T13:00",
+        "to": "2026-11-28T19:00",
+        "photo": {
+          "src": "/assets/img/wine/wine-tasting-960.webp",
+          "srcset": "/assets/img/wine/wine-tasting-480.webp 480w, /assets/img/wine/wine-tasting-720.webp 720w, /assets/img/wine/wine-tasting-960.webp 960w",
+          "width": 960,
+          "height": 720,
+          "alt": "Wine tasting in a cellar"
+        }
+      },
+      "featured": true,
+      "cs": {
+        "tag": "Ochutnávka",
+        "title": "Den otevřených sklepů ve Sklípku U Berounky",
+        "badge": [
+          "lis",
+          "28"
+        ],
+        "when": "so 28. 11., 13:00-19:00",
+        "summary": "Ochutnávka bílého vína z barikových sudů a rosé",
+        "linkLabel": "Navštívit sklep"
+      }
+    },
+    {
+      "id": "advent-market",
+      "title": "Advent market on Husovo náměstí",
+      "type": "Market",
+      "place": "Beroun",
+      "venue": "Husovo náměstí, Beroun",
+      "start": "2026-11-29",
+      "end": "2026-12-20",
+      "weekdays": [
+        5,
+        6
+      ],
+      "time": [
+        "09:00",
+        "18:00"
+      ],
+      "image": "/assets/img/places/beroun-old-town-720.webp",
+      "short": "Advent market",
+      "card": {
+        "tag": "Market",
+        "title": "Advent market on Husovo náměstí",
+        "badge": [
+          "From",
+          "29.11"
+        ],
+        "when": "weekends 29 Nov-20 Dec, 9:00-18:00",
+        "summary": "Ceramics, bakers and winemakers from the district",
+        "link": {
+          "url": "/pages/producer.html",
+          "label": "Who’s selling",
+          "hidden": "Advent market"
+        },
+        "from": "2026-11-29T09:00",
+        "to": "2026-12-20T18:00",
+        "photo": {
+          "src": "/assets/img/places/beroun-old-town-720.webp",
+          "srcset": "/assets/img/places/beroun-old-town-480.webp 480w, /assets/img/places/beroun-old-town-720.webp 720w",
+          "width": 720,
+          "height": 480,
+          "alt": "Plzeňská brána in Beroun old town"
+        }
+      },
+      "cs": {
+        "tag": "Trh",
+        "title": "Adventní trh na Husově náměstí",
+        "badge": [
+          "Do",
+          "20. 12."
+        ],
+        "when": "o víkendech 29. 11. - 20. 12., 9:00-18:00",
+        "summary": "Keramika, pekaři a vinaři z okresu",
+        "linkLabel": "Kdo prodává"
+      }
+    },
+    {
+      "id": "pottery-workshop",
+      "title": "Pottery workshop for beginners",
+      "type": "Workshop",
+      "place": "Nižbor",
+      "venue": "Hliněná dílna, Na Výsluní 7, Nižbor",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "weekdays": null,
+      "time": [
+        "10:00",
+        "13:00"
+      ],
+      "image": "/assets/img/ceramics/pottery-hands-720.webp",
+      "short": "Pottery workshop",
+      "card": {
+        "tag": "Workshop",
+        "title": "Pottery workshop for beginners",
+        "badge": [
+          "Dec",
+          "6"
+        ],
+        "when": "Sun 6 Dec, 10:00-13:00",
+        "summary": "650 CZK including clay and firing",
+        "link": {
+          "url": "/pages/producers/producer-ceramics.html",
+          "label": "Book a place",
+          "hidden": "Pottery workshop"
+        },
+        "from": "2026-12-06T10:00",
+        "to": "2026-12-06T13:00",
+        "photo": {
+          "src": "/assets/img/ceramics/pottery-hands-720.webp",
+          "srcset": "/assets/img/ceramics/pottery-hands-480.webp 480w, /assets/img/ceramics/pottery-hands-720.webp 720w",
+          "width": 720,
+          "height": 480,
+          "alt": "Hands shaping clay on a wheel"
+        }
+      },
+      "featured": true,
+      "cs": {
+        "tag": "Dílna",
+        "title": "Keramická dílna pro začátečníky",
+        "badge": [
+          "pro",
+          "6"
+        ],
+        "when": "ne 6. 12., 10:00-13:00",
+        "summary": "650 Kč včetně hlíny a výpalu",
+        "linkLabel": "Rezervovat místo"
+      }
+    },
+    {
+      "id": "kolace-class",
+      "title": "Christmas koláče baking class",
+      "type": "Workshop",
+      "place": "Beroun-Hostim",
+      "venue": "Domácí pekárna Hostim, Hostim 18, Beroun",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "weekdays": null,
+      "time": [
+        "09:00",
+        "12:00"
+      ],
+      "image": "/assets/img/bakery/seeded-loaf-480.webp",
+      "short": "Koláče baking class",
+      "card": {
+        "tag": "Workshop",
+        "title": "Christmas koláče baking class",
+        "badge": [
+          "Dec",
+          "12"
+        ],
+        "when": "Sat 12 Dec, 9:00-12:00",
+        "summary": "Bake traditional Berounsko koláče",
+        "link": {
+          "url": "/pages/producers/producer-hostim.html",
+          "label": "Book a place",
+          "hidden": "Koláče baking class"
+        },
+        "from": "2026-12-12T09:00",
+        "to": "2026-12-12T12:00",
+        "photo": {
+          "src": "/assets/img/bakery/seeded-loaf-480.webp",
+          "srcset": "/assets/img/bakery/seeded-loaf-320.webp 320w, /assets/img/bakery/seeded-loaf-480.webp 452w",
+          "width": 452,
+          "height": 678,
+          "alt": "Freshly baked bread"
+        }
+      },
+      "cs": {
+        "tag": "Dílna",
+        "title": "Kurz pečení vánočních koláčů",
+        "badge": [
+          "pro",
+          "12"
+        ],
+        "when": "so 12. 12., 9:00-12:00",
+        "summary": "Upečte si tradiční koláče z Berounska",
+        "linkLabel": "Rezervovat místo"
+      }
+    },
+    {
+      "id": "vinobrani",
+      "title": "Karlštejn wine harvest (vinobraní)",
+      "type": "Festival",
+      "place": "Karlštejn",
+      "venue": "Karlštejn village",
+      "start": "2026-09-26",
+      "end": "2026-09-27",
+      "weekdays": null,
+      "time": [
+        "10:00",
+        "22:00"
+      ],
+      "image": "/assets/img/wine/vineyard-rows-960.webp",
+      "short": "Karlštejn vinobraní",
+      "card": {
+        "tag": "Festival",
+        "title": "Karlštejn wine harvest (vinobraní)",
+        "badge": [
+          "Sep",
+          "26-27"
+        ],
+        "when": "26-27 Sep 2026",
+        "summary": "Wine, music and a historic procession",
+        "link": {
+          "url": "/pages/producers/producer-cellar.html",
+          "label": "Wine producers",
+          "hidden": "Karlštejn vinobraní"
+        },
+        "from": "2026-09-26T10:00",
+        "to": "2026-09-27T22:00",
+        "photo": {
+          "src": "/assets/img/wine/vineyard-rows-960.webp",
+          "srcset": "/assets/img/wine/vineyard-rows-480.webp 480w, /assets/img/wine/vineyard-rows-720.webp 720w, /assets/img/wine/vineyard-rows-960.webp 960w",
+          "width": 960,
+          "height": 640,
+          "alt": "Vineyard rows in late summer"
+        }
+      }
+    },
+    {
+      "id": "pottery-market",
+      "title": "Autumn pottery market",
+      "type": "Market",
+      "place": "Beroun",
+      "venue": "Husovo náměstí, Beroun",
+      "start": "2026-10-03",
+      "end": "2026-10-04",
+      "weekdays": null,
+      "time": [
+        "09:00",
+        "18:00"
+      ],
+      "image": "/assets/img/places/beroun-pottery-market-720.webp",
+      "short": "Autumn pottery market",
+      "card": {
+        "tag": "Market",
+        "title": "Autumn pottery market",
+        "badge": [
+          "Oct",
+          "3-4"
+        ],
+        "when": "3-4 Oct 2026",
+        "summary": "Potters from all over Bohemia",
+        "link": {
+          "url": "/pages/producers/producer-keramika.html",
+          "label": "Pottery studios",
+          "hidden": "Autumn pottery market"
+        },
+        "from": "2026-10-03T09:00",
+        "to": "2026-10-04T18:00",
+        "photo": {
+          "src": "/assets/img/places/beroun-pottery-market-720.webp",
+          "srcset": "/assets/img/places/beroun-pottery-market-480.webp 480w, /assets/img/places/beroun-pottery-market-720.webp 720w",
+          "width": 720,
+          "height": 960,
+          "alt": "Ceramics on a market stall"
+        }
+      }
+    },
+    {
+      "id": "cheese-wine",
+      "title": "Cheese & wine evening",
+      "type": "Tasting",
+      "place": "Tetín",
+      "venue": "Vinice Na Stráni, Na Stráni 3, Tetín",
+      "start": "2026-10-17",
+      "end": "2026-10-17",
+      "weekdays": null,
+      "time": [
+        "18:00",
+        "21:00"
+      ],
+      "image": "/assets/img/wine/wine-glasses-720.webp",
+      "short": "Cheese & wine evening",
+      "card": {
+        "tag": "Tasting",
+        "title": "Cheese & wine evening",
+        "badge": [
+          "Oct",
+          "17"
+        ],
+        "when": "Sat 17 Oct 2026, 18:00-21:00",
+        "summary": "Local cheese with Tetín wines",
+        "link": {
+          "url": "/pages/producers/producer-vineyard.html",
+          "label": "Visit the vineyard",
+          "hidden": "Cheese & wine evening"
+        },
+        "from": "2026-10-17T18:00",
+        "to": "2026-10-17T21:00",
+        "photo": {
+          "src": "/assets/img/wine/wine-glasses-720.webp",
+          "srcset": "/assets/img/wine/wine-glasses-480.webp 480w, /assets/img/wine/wine-glasses-720.webp 720w",
+          "width": 720,
+          "height": 480,
+          "alt": "Glasses of red and white wine"
+        }
+      }
+    }
+  ]
+}

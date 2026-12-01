@@ -1,0 +1,53 @@
+Code checks, 2026-11-30
+
+$ grep -rn "fetch(" src/assets/js/      -> only the data module
+src/assets/js/api.js:36:    return fetch(address, options)
+
+$ grep -rn "api/\|https://" src/assets/js/      -> addresses only in config.js
+src/assets/js/config.js:58:    contact: '/api/contact',
+src/assets/js/config.js:59:    register: '/api/register',
+src/assets/js/config.js:60:    eventRequest: '/api/events/request',
+src/assets/js/config.js:61:    assistantChat: '/api/assistant',
+src/assets/js/config.js:62:    planDay: '/api/plan-day',
+src/assets/js/config.js:64:    ai: '/api/gemini'
+src/assets/js/config.js:69:      url: 'https://api.open-meteo.com/v1/forecast',
+src/assets/js/config.js:70:      website: 'https://open-meteo.com/',
+src/assets/js/config.js:75:      search: 'https://mapy.cz/zakladni',
+src/assets/js/config.js:76:      tiles: 'https://api.mapy.cz/v1/maptiles/basic/256/{z}/{x}/{y}',
+src/assets/js/config.js:77:      route: 'https://api.mapy.cz/v1/routing/route'
+
+$ grep -rniE "googleapis|x-goog-api-key" src/      -> must be empty: only the server (server/gemini.py) talks to Google
+(empty)
+
+$ grep -n "@media" src/assets/css/style.css      -> min-width, reduced motion and print only (mobile-first)
+691:@media (prefers-reduced-motion: reduce) {
+2502:@media (min-width: 381px) {
+2513:@media (min-width: 768px) {
+2743:@media (min-width: 961px) {
+3323:@media (min-width: 768px) {
+3379:@media (min-width: 961px) {
+3390:@media (prefers-reduced-motion: reduce) {
+3418:@media print {
+
+$ grep -n "@media.*max-width" src/assets/css/style.css      -> must be empty
+(empty)
+
+$ grep -rc --include=*.html 'fetchpriority="low"' src/      (images built by scripts get it in main.js)
+src/404.html:0
+src/index.html:6
+src/pages/contact-about.html:8
+src/pages/events.html:0
+src/pages/index-cs.html:6
+src/pages/plan.html:0
+src/pages/privacy.html:0
+src/pages/producer.html:1
+src/pages/producers/producer-bakery.html:0
+src/pages/producers/producer-cellar.html:0
+src/pages/producers/producer-ceramics.html:0
+src/pages/producers/producer-farma.html:0
+src/pages/producers/producer-hostim.html:0
+src/pages/producers/producer-keramika.html:0
+src/pages/producers/producer-statek.html:0
+src/pages/producers/producer-vineyard.html:0
+src/pages/products.html:0
+src/pages/register.html:0

@@ -1,0 +1,2 @@
+Pages: 18  <img> tags: 55  with loading="lazy": 21  photos in data/*.json: 55
+Problems: 0

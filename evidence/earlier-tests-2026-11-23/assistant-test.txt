@@ -1,0 +1,7 @@
+-- Gemini test server
+OK {"t":"Mock Gemini answer. Farmers’ market on Husovo náměstí (Market) at Husovo náměstí, Beroun, every Saturday, 8:00","links":["events.html#farmers-market"],"note":"Answered with AI from Berounsko Hub listings"} calls schema key sent true
+NOSCHEMA {"t":"Mock Gemini answer. Farmers’ market on Husovo náměstí (Market) at Husovo náměstí, Beroun, every Saturday, 8:00","links":["events.html#farmers-market"],"note":"Answered with AI from Berounsko Hub listings"} calls schema>plain key sent true
+QUOTA {"t":"Farmers’ market on Husovo náměstí (Market) at Husovo náměstí, Beroun, every Saturday, 8:00-12:00. Farma Pod Sk","links":["events.html#farmers-market","events.html#crafts-popup","events.html#open-cellar"],"note":"The free Gemini limit was reached. The AI service is not available right now, so this answer comes from our listings."} calls schema key sent true
+errors []
+-- axe-core with the assistant open (WCAG 2.2 A and AA), Escape and focus return
+ALL OK 18

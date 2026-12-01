@@ -1,0 +1,3 @@
+W3C CSS Validator (https://jigsaw.w3.org/css-validator/validator), profile CSS level 3 + SVG, 2026-11-30
+
+style.css  valid: True, errors 0, warnings 34

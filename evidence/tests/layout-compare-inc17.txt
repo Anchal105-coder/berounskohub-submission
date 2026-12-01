@@ -1,0 +1,30 @@
+Layout comparison for INC-17, 2026-11-30, headless Chrome
+Computed styles and boxes of every element, old and new site, 17 pages and other page states at 14 widths from 320 to 1440px.
+
+pages/producer.html@320: element count 269 vs 270
+pages/producer.html@360: element count 269 vs 270
+pages/producer.html@380: element count 269 vs 270
+pages/producer.html@381: element count 269 vs 270
+pages/producer.html@390: element count 269 vs 270
+pages/producer.html@500: element count 269 vs 270
+pages/producer.html@767: element count 269 vs 270
+pages/producer.html@768: element count 269 vs 270
+pages/producer.html@800: element count 269 vs 270
+pages/producer.html@960: element count 269 vs 270
+pages/producer.html@961: element count 269 vs 270
+pages/producer.html@1100: element count 269 vs 270
+pages/producer.html@1280: element count 269 vs 270
+pages/producer.html@1440: element count 269 vs 270
+pages/producers/producer-cellar.html@1440  div.wrap@35  box 88.5,121.3,1248,360 -> 88.5,121.3,1248,360  
+pages/producers/producer-cellar.html@1440: 1 elements differ
+pages/events.html@1440  div.wrap@34  box 88.5,121.3,1248,280 -> 88.5,121.3,1248,280  
+pages/events.html@1440: 1 elements differ
+states compared 262 elements compared 61224 states with differences 16
+
+The Producers page has one element more (the wrapper of the "Next market" box), so it is compared again without it:
+
+Producers page: states 14 elements compared 3766
+  div.glass.box.next-market -> div.glass.box (same box, style differs) at 320, 360, 380, 381, 390, 500, 767, 768, 800, 960, 961, 1100, 1280, 1440
+
+The only style difference there is the outer box (no longer a flex container); its size and position and every other element are the same.
+The differences on events.html and producer-cellar.html at 1440px have an identical box (events.html was not changed): recording noise.

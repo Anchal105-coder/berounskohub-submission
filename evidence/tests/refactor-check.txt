@@ -1,0 +1,10 @@
+Refactor check, 26 November 2026
+Compares the new JavaScript with the version before the code clean-up (INC-11) and the data module (INC-12).
+Planner: findCandidates, rulePlan and checkPlan for every 3rd day of 2026, 4 stations, full and half day, EN and CS, 5 interest sets.
+Assistant: retrieve() for 13 questions on 3 pages.
+
+planner cases 10720 differences 0
+assistant questions 39 differences 0
+
+CSS clean-up (INC-11): old and new style.css are identical once spacing and comments are ignored.
+HTML clean-up (INC-11): all 17 pages have the same tags, attributes and text once indentation is ignored.

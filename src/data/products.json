@@ -1,0 +1,311 @@
+{
+  "updated": "2026-11-26",
+  "items": [
+    {
+      "id": "goat-cheese",
+      "name": "Fresh goat cheese & tvaroh",
+      "producer": "farma",
+      "price": 120,
+      "unit": "250 g",
+      "img": "goat-cheese",
+      "buy": [
+        "shop",
+        "market"
+      ],
+      "extra": false,
+      "featured": true,
+      "priceFrom": false,
+      "category": "dairy",
+      "image": "/assets/img/dairy/goat-cheese-960.webp",
+      "url": "/pages/producers/producer-farma.html",
+      "photo": {
+        "src": "/assets/img/dairy/goat-cheese-960.webp",
+        "srcset": "/assets/img/dairy/goat-cheese-480.webp 480w, /assets/img/dairy/goat-cheese-720.webp 720w, /assets/img/dairy/goat-cheese-960.webp 960w",
+        "width": 960,
+        "height": 540
+      },
+      "cs": {
+        "name": "Čerstvý kozí sýr a tvaroh",
+        "category": "Mléčné",
+        "price": "120 Kč / 250 g"
+      }
+    },
+    {
+      "id": "rye-sourdough",
+      "name": "Rye sourdough loaf",
+      "producer": "bakery",
+      "price": 85,
+      "unit": "900 g",
+      "img": "sourdough",
+      "buy": [
+        "shop",
+        "market",
+        "box"
+      ],
+      "extra": false,
+      "featured": true,
+      "priceFrom": false,
+      "category": "bakery",
+      "image": "/assets/img/bakery/sourdough-960.webp",
+      "url": "/pages/producers/producer-bakery.html",
+      "photo": {
+        "src": "/assets/img/bakery/sourdough-960.webp",
+        "srcset": "/assets/img/bakery/sourdough-480.webp 480w, /assets/img/bakery/sourdough-720.webp 720w, /assets/img/bakery/sourdough-960.webp 960w",
+        "width": 960,
+        "height": 1200
+      },
+      "cs": {
+        "name": "Žitný kvasový chléb",
+        "category": "Pekařství",
+        "price": "85 Kč / 900 g"
+      }
+    },
+    {
+      "id": "red-wine",
+      "name": "Red wine, dry",
+      "producer": "vineyard",
+      "price": 290,
+      "unit": "0.75 l",
+      "img": "red-grapes",
+      "buy": [
+        "shop",
+        "market"
+      ],
+      "extra": false,
+      "featured": true,
+      "priceFrom": false,
+      "category": "wine",
+      "image": "/assets/img/wine/red-grapes-960.webp",
+      "url": "/pages/producers/producer-vineyard.html",
+      "photo": {
+        "src": "/assets/img/wine/red-grapes-960.webp",
+        "srcset": "/assets/img/wine/red-grapes-480.webp 480w, /assets/img/wine/red-grapes-720.webp 720w, /assets/img/wine/red-grapes-960.webp 960w",
+        "width": 960,
+        "height": 480
+      },
+      "cs": {
+        "name": "Červené víno, suché",
+        "category": "Víno",
+        "price": "290 Kč / 0.75 l"
+      }
+    },
+    {
+      "id": "clay-bowl",
+      "name": "Hand-shaped clay bowl",
+      "producer": "ceramics",
+      "price": 450,
+      "unit": "",
+      "img": "pottery-hands",
+      "buy": [
+        "shop"
+      ],
+      "extra": true,
+      "featured": false,
+      "priceFrom": false,
+      "category": "crafts",
+      "image": "/assets/img/ceramics/pottery-hands-720.webp",
+      "url": "/pages/producers/producer-ceramics.html",
+      "photo": {
+        "src": "/assets/img/ceramics/pottery-hands-720.webp",
+        "srcset": "/assets/img/ceramics/pottery-hands-480.webp 480w, /assets/img/ceramics/pottery-hands-720.webp 720w",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "id": "goat-milk",
+      "name": "Goat milk",
+      "producer": "farma",
+      "price": 45,
+      "unit": "1 l",
+      "img": "goat2",
+      "buy": [
+        "shop",
+        "market"
+      ],
+      "extra": false,
+      "featured": false,
+      "priceFrom": false,
+      "category": "dairy",
+      "image": "/assets/img/dairy/goat2-480.webp",
+      "url": "/pages/producers/producer-farma.html",
+      "photo": {
+        "src": "/assets/img/dairy/goat2-480.webp",
+        "srcset": "/assets/img/dairy/goat2-320.webp 320w, /assets/img/dairy/goat2-480.webp 480w",
+        "width": 480,
+        "height": 322
+      }
+    },
+    {
+      "id": "white-wine",
+      "name": "Barrel-aged white wine",
+      "producer": "cellar",
+      "price": 320,
+      "unit": "0.75 l",
+      "img": "wine-cellar",
+      "buy": [
+        "shop"
+      ],
+      "extra": true,
+      "featured": false,
+      "priceFrom": false,
+      "category": "wine",
+      "image": "/assets/img/wine/wine-cellar-960.webp",
+      "url": "/pages/producers/producer-cellar.html",
+      "photo": {
+        "src": "/assets/img/wine/wine-cellar-960.webp",
+        "srcset": "/assets/img/wine/wine-cellar-480.webp 480w, /assets/img/wine/wine-cellar-720.webp 720w, /assets/img/wine/wine-cellar-960.webp 960w",
+        "width": 960,
+        "height": 960
+      }
+    },
+    {
+      "id": "breakfast-box",
+      "name": "Sourdough breakfast box",
+      "producer": "bakery",
+      "price": 390,
+      "unit": "",
+      "img": "bread-butter",
+      "buy": [
+        "shop",
+        "market",
+        "box"
+      ],
+      "extra": false,
+      "featured": false,
+      "priceFrom": false,
+      "category": "bakery",
+      "image": "/assets/img/bakery/bread-butter-960.webp",
+      "url": "/pages/producers/producer-bakery.html",
+      "photo": {
+        "src": "/assets/img/bakery/bread-butter-960.webp",
+        "srcset": "/assets/img/bakery/bread-butter-480.webp 480w, /assets/img/bakery/bread-butter-720.webp 720w, /assets/img/bakery/bread-butter-960.webp 960w",
+        "width": 960,
+        "height": 720
+      }
+    },
+    {
+      "id": "ceramic-mugs",
+      "name": "Handmade ceramic mugs",
+      "producer": "ceramics",
+      "price": 250,
+      "unit": "",
+      "img": "ceramic-mugs",
+      "buy": [
+        "shop"
+      ],
+      "extra": true,
+      "featured": true,
+      "priceFrom": true,
+      "category": "crafts",
+      "image": "/assets/img/ceramics/ceramic-mugs-720.webp",
+      "url": "/pages/producers/producer-ceramics.html",
+      "photo": {
+        "src": "/assets/img/ceramics/ceramic-mugs-720.webp",
+        "srcset": "/assets/img/ceramics/ceramic-mugs-480.webp 480w, /assets/img/ceramics/ceramic-mugs-720.webp 720w",
+        "width": 720,
+        "height": 720
+      },
+      "cs": {
+        "name": "Ruční keramické hrnky",
+        "category": "Řemesla",
+        "price": "od 250 Kč"
+      }
+    },
+    {
+      "id": "farm-cheese",
+      "name": "Farmhouse cheese selection",
+      "producer": "statek",
+      "price": 160,
+      "unit": "300 g",
+      "img": "farm-cheese",
+      "buy": [
+        "shop",
+        "market"
+      ],
+      "extra": false,
+      "featured": false,
+      "priceFrom": false,
+      "category": "dairy",
+      "image": "/assets/img/dairy/farm-cheese-480.webp",
+      "url": "/pages/producers/producer-statek.html",
+      "photo": {
+        "src": "/assets/img/dairy/farm-cheese-480.webp",
+        "srcset": "/assets/img/dairy/farm-cheese-320.webp 320w, /assets/img/dairy/farm-cheese-480.webp 480w",
+        "width": 480,
+        "height": 480
+      }
+    },
+    {
+      "id": "rose",
+      "name": "Karlštejn rosé",
+      "producer": "cellar",
+      "price": 260,
+      "unit": "0.75 l",
+      "img": "wine-glasses",
+      "buy": [
+        "shop"
+      ],
+      "extra": true,
+      "featured": false,
+      "priceFrom": false,
+      "category": "wine",
+      "image": "/assets/img/wine/wine-glasses-720.webp",
+      "url": "/pages/producers/producer-cellar.html",
+      "photo": {
+        "src": "/assets/img/wine/wine-glasses-720.webp",
+        "srcset": "/assets/img/wine/wine-glasses-480.webp 480w, /assets/img/wine/wine-glasses-720.webp 720w",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "id": "stoneware-mug",
+      "name": "Stoneware mug",
+      "producer": "keramika",
+      "price": 320,
+      "unit": "",
+      "img": "stoneware-mug",
+      "buy": [
+        "shop"
+      ],
+      "extra": true,
+      "featured": false,
+      "priceFrom": false,
+      "category": "crafts",
+      "image": "/assets/img/ceramics/stoneware-mug-480.webp",
+      "url": "/pages/producers/producer-keramika.html",
+      "photo": {
+        "src": "/assets/img/ceramics/stoneware-mug-480.webp",
+        "srcset": "/assets/img/ceramics/stoneware-mug-320.webp 320w, /assets/img/ceramics/stoneware-mug-480.webp 480w",
+        "width": 480,
+        "height": 607
+      }
+    },
+    {
+      "id": "seeded-loaf",
+      "name": "Seeded country loaf",
+      "producer": "hostim",
+      "price": 95,
+      "unit": "800 g",
+      "img": "seeded-loaf",
+      "buy": [
+        "shop",
+        "market",
+        "box"
+      ],
+      "extra": false,
+      "featured": false,
+      "priceFrom": false,
+      "category": "bakery",
+      "image": "/assets/img/bakery/seeded-loaf-480.webp",
+      "url": "/pages/producers/producer-hostim.html",
+      "photo": {
+        "src": "/assets/img/bakery/seeded-loaf-480.webp",
+        "srcset": "/assets/img/bakery/seeded-loaf-320.webp 320w, /assets/img/bakery/seeded-loaf-480.webp 452w",
+        "width": 452,
+        "height": 678
+      }
+    }
+  ]
+}
