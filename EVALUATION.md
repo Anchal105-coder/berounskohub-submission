@@ -105,7 +105,7 @@ Evaluation date: 30 November 2026, updated 9 December 2026.
 | DoD-03 | No console errors | Met | `evidence/tests/functional-test.txt`, `edge-test.txt`, `firefox-test.txt` (18 pages at 320 and 1280px) |
 | DoD-04 | No keys or passwords | Met | `evidence/tests/secret-check.txt` |
 | DoD-05 | axe / Lighthouse accessibility, 0 errors | Met | `evidence/accessibility/axe-results.txt` (9 Dec: 59 page states, 0 violations); Lighthouse accessibility 100 on all pages |
-| DoD-06 | Keyboard only, visible focus | Partly met | Automated focus checks (`wcag22-checks.json`); manual test not run |
+| DoD-06 | Keyboard only, visible focus | Met | Manual test K1–K10 passed, 9 Dec 2026, Anchal Singh, Chrome 158 (`evidence/accessibility/manual-tests.md`, `evidence/screenshots/manual/`) |
 | DoD-07 | Screen reader test | Not met | Not run (`evidence/accessibility/manual-tests.md`) |
 | DoD-08 | Contrast ≥ 4.5:1 | Met | Ratios in `design/DESIGN.md`. No axe `color-contrast` violations on 30 Nov. |
 | DoD-09 | Reduced motion respected | Met | `src/assets/css/style.css` section 19 (`prefers-reduced-motion: reduce`) |
@@ -147,7 +147,7 @@ Each finding became a permanent check in the Definition of Done.
 
 Late in the project, five Lighthouse reports turned out to hold a Chrome error page instead of a measurement, and the newest results were not committed. Both became DoD items (DoD-37, DoD-38).
 
-Open items are photo licences and the manual tests.
+Open items are photo licences and the remaining manual tests (screen reader, Safari, second computer).
 
 Future projects would benefit from an agreed Definition of Done before development, loading limits for every increment, an AI log kept during the work, and manual tests with a named tester and date.
 

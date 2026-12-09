@@ -2,7 +2,7 @@
 
 Related: DoD-06, DoD-07 and DoD-26.
 
-Tester: **Yati Su**. Status: **Not run**.
+Status: keyboard test (section 1) **done** on 9 December 2026 by Anchal Singh, all 10 checks passed. Sections 2–4: **Not run**.
 
 ## Setup
 
@@ -16,7 +16,7 @@ Tester: **Yati Su**. Status: **Not run**.
 
 ## 1. Keyboard only
 
-Date: ______________  Browser and version: ______________________
+Date: 9 December 2026  Tester: Anchal Singh  Browser and version: Chrome 158.0.8127.108 (Windows 11)
 
 | Item | Detail |
 | --- | --- |
@@ -27,26 +27,27 @@ Date: ______________  Browser and version: ______________________
 
 | # | Test | Expected | Result |
 | --- | --- | --- | --- |
-| K1 | Home: one Tab, then Enter | Skip link appears; focus moves to the content | |
-| K2 | Tab through the Home page | Visible focus on every control, nothing hidden | |
-| K3 | 820px: menu button with Enter, Tab, Escape | Menu opens and closes; focus returns to the button | |
-| K4 | Products: search, "Wine" chip with Space, one filter, sort with arrows | List and count update | |
-| K5 | Events tabs: Left, Right, Home, End | Tab and panel change; one tab in the Tab order | |
-| K6 | Calendar: Enter on an event day | Events listed below the calendar | |
-| K7 | Contact form sent empty | Field errors; focus on the first wrong field | |
-| K8 | Correct form sent, then Escape | Dialog with focus on Close; focus returns to Send | |
-| K9 | "Ask the hub": open, question, Escape | Focus in the input; answer; focus returns to the button | |
-| K10 | Plan my day sent by keyboard | Plan appears with focus on the result | |
+| K1 | Home: one Tab, then Enter | Skip link appears; focus moves to the content | Pass |
+| K2 | Tab through the Home page | Visible focus on every control, nothing hidden | Pass |
+| K3 | 820px: menu button with Enter, Tab, Escape | Menu opens and closes; focus returns to the button | Pass |
+| K4 | Products: search, "Wine" chip with Space, one filter, sort with arrows | List and count update | Pass |
+| K5 | Events tabs: Left, Right, Home, End | Tab and panel change; one tab in the Tab order | Pass |
+| K6 | Calendar: Enter on an event day | Events listed below the calendar | Pass |
+| K7 | Contact form sent empty | Field errors; focus on the first wrong field | Pass |
+| K8 | Correct form sent, then Escape | Dialog with focus on Close; focus returns to Send | Pass |
+| K9 | "Ask the hub": open, question, Escape | Focus in the input; answer; focus returns to the button | Pass |
+| K10 | Plan my day sent by keyboard | Plan appears with focus on the result | Pass |
 
 | Screenshot | File name | Image |
 | --- | --- | --- |
-| Skip link (K1) | `k1-skip-link.png` | _pending_ |
-| Focused card or link (K2) | `k2-focus.png` | _pending_ |
-| Open menu (K3) | `k3-menu.png` | _pending_ |
-| Focused events tab (K5) | `k5-tabs.png` | _pending_ |
-| Form errors (K7) | `k7-form-errors.png` | _pending_ |
-| Dialog (K8) | `k8-dialog.png` | _pending_ |
-| Assistant panel (K9) | `k9-assistant.png` | _pending_ |
+| Skip link (K1) | `k1-skip-link.png` | ![K1](../screenshots/manual/k1-skip-link.png) |
+| Focused card or link (K2) | `k2-focus.png` | ![K2](../screenshots/manual/k2-focus.png) |
+| Open menu (K3) | `k3-menu.png` | ![K3](../screenshots/manual/k3-menu.png) |
+| Focused events tab (K5) | `k5-tabs.png` | ![K5](../screenshots/manual/k5-tabs.png) |
+| Form errors (K7) | `k7-form-errors.png` | ![K7](../screenshots/manual/k7-form-errors.png) |
+| Dialog (K8) | `k8-dialog.png` | ![K8](../screenshots/manual/k8-dialog.png) |
+| Products with filters (K4, extra) | `k4-products.png` | ![K4](../screenshots/manual/k4-products.png) |
+| Assistant panel (K9) | `k9-assistant.png` | ![K9](../screenshots/manual/k9-assistant.png) |
 
 ## 2. Screen reader
 

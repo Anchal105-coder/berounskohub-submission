@@ -46,7 +46,7 @@ Another port: `python server/serve.py 8001`. Server stop: Ctrl+C.
 | Automated tests | Passed in Chrome, Edge and Firefox; accessibility check without violations |
 | HTML and CSS validation | 0 errors on all 18 pages and in the stylesheet (9 December 2026) |
 | Speed (Lighthouse mobile, lab) | All 18 pages within the limits: Performance 100, LCP ≤ 1.7 s (9 December 2026) |
-| Manual tests (keyboard, screen reader, Safari, second computer) | Not run |
+| Manual tests | Keyboard: passed (9 December 2026). Screen reader, Safari, second computer: not run |
 | Photo and map licences | Not confirmed |
 
 ## Offline use
