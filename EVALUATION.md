@@ -131,7 +131,7 @@ Evaluation date: 30 November 2026, updated 9 December 2026.
 | DoD-29 | Every author can explain the code | Met | Walkthrough completed, confirmed by the authors on 30 November 2026 |
 | DoD-30 | LCP image `sizes` matches its real width | Met | `evidence/tests/lcp-check.txt` (phones load the 720px files) |
 | DoD-31 | Image priorities set | Met | `evidence/tests/functional-test.txt` section 12, `evidence/tests/code-checks.txt` |
-| DoD-32 | Every internal address points to an existing file | Met | `evidence/tests/link-check.txt` (1288 addresses, 0 problems) |
+| DoD-32 | Every internal address points to an existing file | Met | `evidence/tests/link-check.txt` (1326 addresses, 0 problems) |
 | DoD-33 | Profile JSON-LD agrees with `producers.json` | Met | `evidence/tests/seo-check.txt` |
 | DoD-34 | Key only on the server, AI features work without it | Met | `evidence/tests/ai-test.txt` (0 failed checks), `evidence/tests/secret-check.txt` |
 | DoD-35 | Event dates follow the current date | Met | `evidence/tests/functional-test.txt` sections 4 and 8 |

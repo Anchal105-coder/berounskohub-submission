@@ -36,7 +36,7 @@ Automated cases use the scripts in `evidence/tools/`. Manual cases are marked **
 | TP-21 | CSS validity | W3C CSS Validator | 0 errors | 0 errors, 34 warnings | Pass |
 | TP-22 | SEO | SEO check | Complete metadata and sitemap | 18 pages correct | Pass |
 | TP-23 | Structured data | validator.schema.org | 0 errors | 36 items, 0 errors, 0 warnings | Pass |
-| TP-24 | Links | Link check | No missing files | 1288 addresses, 0 problems | Pass |
+| TP-24 | Links | Link check | No missing files | 1326 addresses, 0 problems (9 Dec) | Pass |
 | TP-25 | Image files | Image check | Correct formats and sizes | 0 problems | Pass |
 | TP-26 | Secrets | Submission files | No keys, no `.env` | None | Pass |
 | TP-27 | Speed | Lighthouse on all 18 pages after the latest changes | Limits met | 18 of 18 pages; Performance 100, LCP ≤ 1.7s, CLS ≤ 0.034, TBT ≤ 84ms (9 Dec) | Pass |
