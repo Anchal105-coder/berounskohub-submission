@@ -41,6 +41,7 @@ An increment is **done** when every item is answered **yes** for the pages it ch
 | DoD-17 | Is every image used and listed in `design/ASSETS.md`? | `python evidence/tools/image-check.py` | INC-12: an unused photo found |
 | DoD-30 | Does `sizes` of the largest image match its displayed width? | `node evidence/tools/lcp-check.js`; browser inspection | INC-12: LCP above 2.5s on 7 pages |
 | DoD-31 | Is the main image high priority and are lazy images low priority? | Lighthouse; functional test | INC-14: lower photos slowed the main photo |
+| DoD-37 | Does every Lighthouse report contain a measurement (no runtime error), with all reports from one run after the last change? | `evidence/lighthouse/summary.txt`; open each report | INC-24: five reports held a Chrome error page |
 
 ## Data and backend readiness
 
@@ -77,3 +78,4 @@ An increment is **done** when every item is answered **yes** for the pages it ch
 | DoD-27 | Are the PRD, DoD and AI log up to date? | Document review | Start |
 | DoD-28 | Does the site run on a clean computer using only the README? | Test on another computer | Start |
 | DoD-29 | Can every author explain the changed code? | Team walkthrough | Start |
+| DoD-38 | Is every evidence file committed and stored in `evidence/`, so that the ZIP made by `git archive` holds the newest results? | `git status` shows nothing to commit; no test output in the root or `design/` | INC-24: new reports were not committed |

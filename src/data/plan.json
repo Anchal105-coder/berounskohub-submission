@@ -178,7 +178,7 @@
       "type": "Market",
       "village": "Beroun",
       "start": "2026-03-07",
-      "end": "2026-12-19",
+      "end": "2027-12-18",
       "weekdays": [
         5
       ],
@@ -297,6 +297,71 @@
       "close": "21:00",
       "url": "/pages/events.html#cheese-wine",
       "category": "wine"
+    },
+    {
+      "id": "winter-tasting",
+      "name": "Winter wine tasting at Vinice Na Stráni",
+      "type": "Tasting",
+      "village": "Tetín",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "weekdays": null,
+      "open": "15:00",
+      "close": "19:00",
+      "url": "/pages/events.html#winter-tasting",
+      "category": "wine"
+    },
+    {
+      "id": "sourdough-class",
+      "name": "Sourdough bread class at Pekárna Kvásek",
+      "type": "Workshop",
+      "village": "Beroun",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "weekdays": null,
+      "open": "09:00",
+      "close": "12:00",
+      "url": "/pages/events.html#sourdough-class",
+      "category": "bakery"
+    },
+    {
+      "id": "masopust-market",
+      "name": "Masopust carnival market",
+      "type": "Market",
+      "village": "Beroun",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "weekdays": null,
+      "open": "10:00",
+      "close": "16:00",
+      "url": "/pages/events.html#masopust-market",
+      "category": "market"
+    },
+    {
+      "id": "cheese-workshop",
+      "name": "Goat cheese making at Farma Pod Skalou",
+      "type": "Workshop",
+      "village": "Srbsko",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "weekdays": null,
+      "open": "10:00",
+      "close": "13:00",
+      "url": "/pages/events.html#cheese-workshop",
+      "category": "dairy"
+    },
+    {
+      "id": "easter-market",
+      "name": "Easter market on Husovo náměstí",
+      "type": "Market",
+      "village": "Beroun",
+      "start": "2027-03-27",
+      "end": "2027-03-28",
+      "weekdays": null,
+      "open": "09:00",
+      "close": "17:00",
+      "url": "/pages/events.html#easter-market",
+      "category": "market"
     }
   ],
   "places": [

@@ -1,4 +1,4 @@
-AI test, 2026-12-01, headless Chrome. Google is replaced by a local stand-in.
+AI test, 2026-12-09, headless Chrome. Google is replaced by a local stand-in.
 
 Server with a key
 PASS  server says AI is available
@@ -15,7 +15,7 @@ PASS  the .env file is not served: /%2e%2e/.env  [404]
 PASS  the .env file is not served: /..%2f.env  [404]
 
 When Google has a problem
-PASS  missing model: the next one answers  [gemini-3.5-flash-lite, gemini-flash-lite-latest]
+PASS  missing model: the next one answers  [gemini-2.5-flash-lite, gemini-flash-lite-latest]
 PASS  quota used up: all models tried, answer from the listings  [4 calls]
 PASS  wrong key: answer from the listings, no technical message for the visitor
 PASS  wrong key: the reason is shown in the server terminal, without the key

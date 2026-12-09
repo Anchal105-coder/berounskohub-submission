@@ -1,4 +1,4 @@
-Functional test, 2026-12-01, headless Chrome 158.0.8127.37, http://127.0.0.1:8014/
+Functional test, 2026-12-09, headless Chrome 158.0.8127.107, http://127.0.0.1:8000/
 
 1. Console errors and horizontal scrolling (320px and 1280px)
    320px index.html: console errors 0, horizontal overflow 0px
@@ -48,7 +48,7 @@ Functional test, 2026-12-01, headless Chrome 158.0.8127.37, http://127.0.0.1:801
    calendar: "The calendar could not be loaded. All events are listed in the tabs."
 
 4. Calendar from data/events.json
-   days with events this month: 9, selected day: "Saturday 5 December"
+   days with events this month: 10, selected day: "Saturday 12 December"
 
 5. Contact form (validation, JSON to the mock endpoint, success and error)
    empty submit, error messages shown: 3
@@ -67,7 +67,7 @@ Functional test, 2026-12-01, headless Chrome 158.0.8127.37, http://127.0.0.1:801
 
 8. Lists loaded from JSON: producers, events and home pages
    producers: cards 8, count "8 producers shown"
-   events: ongoing 3, past 4, future 2
+   events: ongoing 3, past 5, future 6
    events.html#vinobrani selects tab: tab-past
    index.html: this week 3, products 4, events 3, first product "Fresh goat cheese & tvaroh"
    pages/index-cs.html: this week 3, products 4, events 3, first product "Čerstvý kozí sýr a tvaroh"
@@ -93,9 +93,9 @@ Functional test, 2026-12-01, headless Chrome 158.0.8127.37, http://127.0.0.1:801
    "Try again" on the profile: products 3, header lines 3, error box visible 0
 
 10. Plan my day and assistant send JSON and handle errors
-   plan, wishes "": sent [["planDay",{"date":"2026-12-05","station":"beroun","length":"full","interests":["dairy","nature"],"wishes":"","language":"en"}]]
+   plan, wishes "": sent [["planDay",{"date":"2026-12-12","station":"beroun","length":"full","interests":["dairy","nature"],"wishes":"","language":"en"}]]
       status: "Your plan is ready."
-   plan, wishes "x@fail.test": sent [["planDay",{"date":"2026-12-05","station":"beroun","length":"full","interests":["dairy","nature"],"wishes":"x@fail.test","language":"en"}]]
+   plan, wishes "x@fail.test": sent [["planDay",{"date":"2026-12-12","station":"beroun","length":"full","interests":["dairy","nature"],"wishes":"x@fail.test","language":"en"}]]
       status: "Your request could not be sent. This plan was made in your browser. Your plan is ready."
    assistant, "city of France": "Assistant, I do not have an answer to that yet. Try another question or write to us.From Berounsko Hub listings"
    assistant, "x@fail.test": "Assistant, I do not have an answer to that yet. Try another question or write to us.Your question could not be sent, so this answer comes from our listings."
@@ -117,7 +117,7 @@ Functional test, 2026-12-01, headless Chrome 158.0.8127.37, http://127.0.0.1:801
    pages/producers/producer-statek.html: preload with high priority 1, lazy images 3, lazy without low priority 0, broken images 0
    pages/producers/producer-keramika.html: preload with high priority 1, lazy images 3, lazy without low priority 0, broken images 0
    pages/producers/producer-hostim.html: preload with high priority 1, lazy images 3, lazy without low priority 0, broken images 0
-   pages/events.html: preload with high priority 1, lazy images 9, lazy without low priority 0, broken images 0
+   pages/events.html: preload with high priority 1, lazy images 14, lazy without low priority 0, broken images 0
    pages/contact-about.html: preload with high priority 1, lazy images 8, lazy without low priority 0, broken images 0
    pages/register.html: preload with high priority 1, lazy images 0, lazy without low priority 0, broken images 0
    pages/plan.html: preload with high priority 1, lazy images 0, lazy without low priority 0, broken images 0

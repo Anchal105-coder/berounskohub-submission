@@ -1,10 +1,11 @@
 # Berounsko Hub – Evaluation against the PRD and the DoD
 
-Evaluation date: 30 November 2026, updated 1 December 2026.
+Evaluation date: 30 November 2026, updated 9 December 2026.
 
 - Results: **Met**, **Partly met** or **Not met**, with evidence paths from the project root.
 - Performance figures are laboratory results, not real-user data.
 - Earlier test evidence (23–26 November) uses the previous file paths.
+- In the 9 December Lighthouse and functional test runs, the weather service was answered by a local stand-in because the test computer had no internet access (see `evidence/lighthouse/summary.txt`).
 - Test protocol: `evidence/testing-protocol.md`.
 
 ## 1. Acceptance criteria (PRD increments)
@@ -41,9 +42,9 @@ Evaluation date: 30 November 2026, updated 1 December 2026.
 | INC-9 | Goat cheese question answered with a link | Met | `evidence/tests/functional-test.txt` section 6 |
 | INC-9 | Works without AI and says so | Met | `evidence/tests/ai-test.txt` ("Server without a key") |
 | INC-9 | Escape closes the panel, focus returns | Met | `evidence/earlier-tests-2026-11-23/assistant-test.txt` ("Escape and focus return") |
-| INC-10 | axe: 0 violations at 390, 820 and 1440px | Met | `evidence/accessibility/axe-results.txt` (30 Nov, 56 page states, 0 violations) |
-| INC-10 | W3C Nu checker: 0 errors | Met | `evidence/validator/html.txt` (30 Nov, 0 errors, 0 warnings) |
-| INC-10 | Lighthouse mobile Performance ≥ 90 on every page | Partly met | 12 of 17 pages in the first 30 Nov run; later run in `evidence/lighthouse/summary.txt` |
+| INC-10 | axe: 0 violations at 390, 820 and 1440px | Met | `evidence/accessibility/axe-results.txt` (9 Dec, 59 page states, 0 violations) |
+| INC-10 | W3C Nu checker: 0 errors | Met | `evidence/validator/html.txt` (9 Dec, 18 pages, 0 errors, 0 warnings) |
+| INC-10 | Lighthouse mobile Performance ≥ 90 on every page | Met | 9 Dec: Performance 100 on all 18 pages (`evidence/lighthouse/summary.txt`) |
 | INC-10 | SEO check passes on every page | Met | `evidence/tests/seo-check.txt` |
 | INC-11 | Readable code: `const`/`let`, clear names, small functions, short comments | Met | `src/assets/js/*.js` |
 | INC-11 | Same behaviour as before the clean-up | Met | `evidence/tests/refactor-check.txt` |
@@ -59,7 +60,7 @@ Evaluation date: 30 November 2026, updated 1 December 2026.
 | INC-13 | Website in `src/`, documents in the root | Met | Folder layout of the ZIP, `README.md` |
 | INC-14 | Main image high priority, lazy images low priority | Met | `evidence/tests/functional-test.txt` section 12 |
 | INC-14 | Validators 0 errors, axe 0 violations | Met | `evidence/validator/`, `evidence/accessibility/axe-results.txt` |
-| INC-14 | Lighthouse limits on every page | Partly met | 9 of 17 pages meet all limits; LCP is above 2.5s on the other 8 (`evidence/lighthouse/summary.txt`) |
+| INC-14 | Lighthouse limits on every page | Met | 18 of 18 pages meet all limits; LCP at most 1.7s, CLS at most 0.034, TBT at most 84ms (`evidence/lighthouse/summary.txt`, 9 Dec) |
 | INC-15 | `src/` root holds only home, error page, server files, `pages/`, `assets/`, `data/` | Met | Folder layout of `src/`, `README.md` "Folder structure" |
 | INC-15 | Every page at every folder depth loads without console errors | Met | `evidence/tests/functional-test.txt` section 1, `evidence/tests/link-check.txt` |
 | INC-16 | Home, Producers and Events cards built from `src/data/*.json` | Met | `evidence/tests/functional-test.txt` section 8 |
@@ -90,16 +91,20 @@ Evaluation date: 30 November 2026, updated 1 December 2026.
 | INC-23 | Pages, lists, forms, planner and chat work by double-click | Met | `evidence/tests/file-test.txt`, `evidence/tests/firefox-file-test.txt` |
 | INC-23 | Gemini answers through the server | Met | `evidence/tests/ai-real-key.txt` |
 | INC-23 | Data copy matches the JSON files | Met | `evidence/tests/file-test.txt` |
+| INC-24 | A measurement in every Lighthouse report; all limits met | Met | `evidence/lighthouse/` (18 reports, 9 Dec), `summary.txt` |
+| INC-24 | Events shown in January–March 2027 | Met | `src/data/events.json` (5 events in 2027, weekly market until 18 Dec 2027); `evidence/tests/file-test.txt` |
+| INC-24 | No test outputs or repository copies outside `evidence/` | Met | Project root and `design/` folder |
+| INC-24 | Newest reports in the `git archive` package | Met | Commit of 9 December 2026 |
 
 ## 2. Definition of Done
 
 | ID | Item (short) | Result | Evidence |
 | --- | --- | --- | --- |
-| DoD-01 | W3C Nu HTML Checker, 0 errors | Partly met | 0 errors on 17 earlier pages (`evidence/validator/html.txt`); latest run incomplete |
-| DoD-02 | W3C CSS Validator, 0 errors | Met | `evidence/validator/css.txt` (30 Nov: 0 errors, 34 warnings) |
+| DoD-01 | W3C Nu HTML Checker, 0 errors | Met | `evidence/validator/html.txt` (9 Dec: 18 pages, 0 errors, 0 warnings) |
+| DoD-02 | W3C CSS Validator, 0 errors | Met | `evidence/validator/css.txt` (9 Dec: 0 errors, 34 warnings) |
 | DoD-03 | No console errors | Met | `evidence/tests/functional-test.txt`, `edge-test.txt`, `firefox-test.txt` (18 pages at 320 and 1280px) |
 | DoD-04 | No keys or passwords | Met | `evidence/tests/secret-check.txt` |
-| DoD-05 | axe / Lighthouse accessibility, 0 errors | Met | `evidence/accessibility/axe-results.txt` (59 page states, 0 violations) |
+| DoD-05 | axe / Lighthouse accessibility, 0 errors | Met | `evidence/accessibility/axe-results.txt` (9 Dec: 59 page states, 0 violations); Lighthouse accessibility 100 on all pages |
 | DoD-06 | Keyboard only, visible focus | Partly met | Automated focus checks (`wcag22-checks.json`); manual test not run |
 | DoD-07 | Screen reader test | Not met | Not run (`evidence/accessibility/manual-tests.md`) |
 | DoD-08 | Contrast ≥ 4.5:1 | Met | Ratios in `design/DESIGN.md`. No axe `color-contrast` violations on 30 Nov. |
@@ -109,7 +114,7 @@ Evaluation date: 30 November 2026, updated 1 December 2026.
 | DoD-12 | Works at phone, tablet and desktop widths | Met | `evidence/screenshots/` (30 Nov: 320, 360, 768 and 1280px) |
 | DoD-13 | Mobile-first CSS | Met | `evidence/tests/code-checks.txt` |
 | DoD-14 | Same computed styles after a CSS refactor | Met | `evidence/tests/css-mobile-first-compare.txt`, `layout-compare-inc16.txt`, `layout-compare-inc17.txt`. INC-19 changed the layout on purpose. |
-| DoD-15 | Lighthouse mobile limits | Partly met | LCP above 2.5s on 8 of 17 pages; not measured since later changes (`evidence/lighthouse/summary.txt`) |
+| DoD-15 | Lighthouse mobile limits | Met | 9 Dec: 18 of 18 pages, Performance 100, LCP ≤ 1.7s, CLS ≤ 0.034, TBT ≤ 84ms (`evidence/lighthouse/summary.txt`) |
 | DoD-16 | WebP, srcset, width, height, lazy loading | Met | `evidence/tests/image-check.txt` (HTML), `evidence/tests/functional-test.txt` section 12 (also the cards built from data) |
 | DoD-17 | Every image used and listed | Met | `evidence/tests/image-check.txt`, `design/ASSETS.md` |
 | DoD-18 | Content data from JSON, `fetch` only in `api.js` | Met | `evidence/tests/code-checks.txt`, `evidence/tests/functional-test.txt` sections 8 and 8b |
@@ -130,7 +135,9 @@ Evaluation date: 30 November 2026, updated 1 December 2026.
 | DoD-33 | Profile JSON-LD agrees with `producers.json` | Met | `evidence/tests/seo-check.txt` |
 | DoD-34 | Key only on the server, AI features work without it | Met | `evidence/tests/ai-test.txt` (0 failed checks), `evidence/tests/secret-check.txt` |
 | DoD-35 | Event dates follow the current date | Met | `evidence/tests/functional-test.txt` sections 4 and 8 |
-| DoD-36 | Works by double-click; data copy matches | Met | `evidence/tests/file-test.txt` (0 failed checks in Chrome) |
+| DoD-36 | Works by double-click; data copy matches | Met | `evidence/tests/file-test.txt` (9 Dec: 0 failed checks in Chrome) |
+| DoD-37 | Every Lighthouse report holds a measurement, one run after the last change | Met | `evidence/lighthouse/summary.txt` (18 reports, 9 Dec) |
+| DoD-38 | Evidence committed and inside `evidence/` | Met | Commit of 9 December 2026; `git status` clean |
 
 ## 3. Reflection
 
@@ -138,7 +145,9 @@ Measurable checks were the most useful. The secret scan (DoD-04) found a Gemini 
 
 Each finding became a permanent check in the Definition of Done.
 
-Open items are photo licences, manual tests and a new speed measurement.
+Late in the project, five Lighthouse reports turned out to hold a Chrome error page instead of a measurement, and the newest results were not committed. Both became DoD items (DoD-37, DoD-38).
+
+Open items are photo licences and the manual tests.
 
 Future projects would benefit from an agreed Definition of Done before development, loading limits for every increment, an AI log kept during the work, and manual tests with a named tester and date.
 

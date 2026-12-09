@@ -1,2 +1,2 @@
-Link check: 18 pages, 1288 internal addresses
+Link check: 18 pages, 1326 internal addresses
 Problems: 0

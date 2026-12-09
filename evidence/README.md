@@ -5,7 +5,7 @@ All results are laboratory results from local test runs.
 | Folder / file | Content |
 | --- | --- |
 | `testing-protocol.md` | Test cases, results, date and tester |
-| `lighthouse/` | Lighthouse mobile reports and summary (30 Nov, before the latest layout changes) |
+| `lighthouse/` | Lighthouse mobile reports of all 18 pages and their summary (9 Dec 2026) |
 | `validator/` | HTML, CSS and structured data results |
 | `accessibility/axe-results.txt` | axe results: all pages at 3 widths and 5 states |
 | `accessibility/manual-tests.md` | Keyboard, screen reader and browser test sheets |

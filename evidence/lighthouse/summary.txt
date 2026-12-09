@@ -1,24 +1,27 @@
-Lighthouse 13.6.0, mobile preset, 30 November 2026, after INC-17. Laboratory results.
-Local server with compression, one run per page. Later layout and photo changes are not included.
-Test conditions: ad blocker (its scripts blocked), VPN and another browser active; results vary between runs.
+Lighthouse 13.7.0, mobile preset (simulated throttling), 9 December 2026, after INC-24. Laboratory results, not field data.
+Local server (python server/serve.py) with compression, http://127.0.0.1:8000, one run per page, headless Chrome 158, clean profile.
+The test computer had no internet access, so api.open-meteo.com (home page weather) was answered by a local stand-in,
+as evidence/tools/ai-test.js does for Google. All other files came from the local server.
 
 page                  perf  a11y   bp  seo     LCP    CLS    TBT  failed audits
-index                  100   100   81  100    1388  0.000      0  is-on-https
-index-cs                98   100   81  100    1393  0.028    150  is-on-https
-products                96   100   81  100    2731  0.000     27  is-on-https
-producer                97   100   81  100    2548  0.000      0  is-on-https
-producer-farma          97   100   81  100    2633  0.000      0  is-on-https
-producer-cellar         94   100   81  100    3037  0.000      0  is-on-https
-producer-bakery         91   100   81  100    3408  0.000      0  is-on-https
-producer-ceramics       99   100   81  100    2192  0.000      0  is-on-https
-producer-vineyard       92   100   81  100    3364  0.000      0  is-on-https
-producer-statek         98   100   81  100    2350  0.000      0  is-on-https
-producer-keramika       99   100   81  100    2137  0.000      3  is-on-https
-producer-hostim         96   100   81  100    2816  0.000      0  is-on-https
-events                  97   100   81  100    2456  0.000     57  is-on-https
-contact-about           92   100   81  100    3226  0.000    121  is-on-https
-plan                    98   100   81  100    2285  0.000      0  is-on-https
-privacy                100   100   81  100    1248  0.000      0  is-on-https
-404                    100   100   81   69    1250  0.000      0  is-crawlable,is-on-https
+index                  100   100  100  100     752  0.034     16
+index-cs               100   100  100  100     752  0.001     84
+products               100   100  100  100    1381  0.001      0
+producer               100   100  100  100    1431  0.001      3
+producer-farma         100   100  100  100    1350  0.001      0
+producer-cellar        100   100  100  100    1352  0.001      0
+producer-bakery        100   100  100  100    1429  0.001     18
+producer-ceramics      100   100  100  100    1277  0.001      0
+producer-vineyard      100   100  100  100    1503  0.001      0
+producer-statek        100   100  100  100    1051  0.001      0
+producer-keramika      100   100  100  100    1297  0.001      0
+producer-hostim        100   100  100  100    1352  0.001      4
+events                 100   100  100  100    1653  0.001     63
+contact-about          100   100  100  100    1502  0.018      8
+register               100   100  100  100    1578  0.002      9
+plan                   100   100  100  100    1501  0.032      7
+privacy                100   100  100  100     756  0.011      0
+404                    100   100  100   69     753  0.010      0  is-crawlable
 
-Pages meeting all limits (performance >= 90, LCP <= 2500 ms, CLS <= 0.1, TBT <= 200 ms): 9 of 17
+Pages meeting all limits (performance >= 90, LCP <= 2500 ms, CLS <= 0.1, TBT <= 200 ms): 18 of 18
+404 has SEO 69 on purpose: the error page is noindex (is-crawlable).

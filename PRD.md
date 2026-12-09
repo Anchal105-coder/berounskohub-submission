@@ -6,7 +6,7 @@
 | Team | Group 4: Akhin Asokan Nair, Yati Su, Satyam Dwivedi, Anchal Singh |
 | Course | Internet Technologies (Client Side), ČZU Prague |
 | Status | Final for Part 2 (front-end). Backend next semester. |
-| Last update | 30 November 2026 |
+| Last update | 9 December 2026 |
 | Related | [DoD.md](DoD.md), [AI-LOG.md](AI-LOG.md), [EVALUATION.md](EVALUATION.md), [design/DESIGN.md](design/DESIGN.md) |
 
 ## 1. Problem and goal
@@ -199,7 +199,7 @@ Acceptance criteria:
 - When I run Lighthouse mobile on every page over http, then Performance is ≥ 90.
 - When I run the SEO check, then every page has a unique title and description, one h1, canonical and Open Graph tags.
 
-Status: **Done with notes** (26 November 2026). Validators and axe: no errors. SEO check passed. Speed: see INC-14. Evidence: `evidence/validator/`, `evidence/accessibility/axe-results.txt`, `evidence/lighthouse/summary.txt`.
+Status: **Done** (26 November 2026; speed completed 9 December 2026). Validators and axe: no errors. SEO check passed. Speed: see INC-14. Evidence: `evidence/validator/`, `evidence/accessibility/axe-results.txt`, `evidence/lighthouse/summary.txt`.
 
 ### INC-11 Clean code style
 
@@ -246,7 +246,7 @@ Acceptance criteria:
 - When I run the W3C validators and axe on all pages, then there are 0 errors and 0 violations.
 - When I run Lighthouse mobile on every page, then Performance is at least 90, LCP at most 2.5s, CLS at most 0.1 and TBT at most 200ms.
 
-Status: **Done with notes** (30 November 2026). LCP above 2.5s on 8 of 17 pages (up to 3.4s); other limits met. New measurement open. Evidence: `evidence/lighthouse/summary.txt`.
+Status: **Done** (9 December 2026). The 30 November run had LCP above 2.5s on 8 of 17 pages; after the image fixes, the INC-24 run meets every limit on all 18 pages (LCP at most 1.7s). Evidence: `evidence/lighthouse/summary.txt`.
 
 ### INC-15 Clear folder structure
 
@@ -331,7 +331,7 @@ Acceptance criteria:
 - When the structured data is validated, then there are no errors, and the main flows pass in Edge.
 - When Lighthouse is run again, then the limits of INC-14 are met.
 
-Status: **Done with notes** (30 November 2026). Speed not yet measured again. Evidence: `evidence/testing-protocol.md`.
+Status: **Done** (30 November 2026; speed measured again in INC-24 on 9 December 2026). Evidence: `evidence/testing-protocol.md`, `evidence/lighthouse/summary.txt`.
 
 ### INC-22 Final clean-up
 
@@ -354,6 +354,18 @@ Acceptance criteria:
 - When the data copy is compared with the JSON files, then they are the same.
 
 Status: **Done** (1 December 2026). Evidence: `evidence/tests/file-test.txt`, `evidence/tests/firefox-file-test.txt`, `evidence/tests/functional-test.txt`, `evidence/tests/ai-real-key.txt`.
+
+### INC-24 Release fixes and current evidence (FR6, NFR5)
+
+*User story:* As an assessor, I want every report in the package to be complete and current, so that I can check each result.
+
+Acceptance criteria:
+- When I open any report in `evidence/lighthouse/`, then it contains a measurement, and all 18 pages meet Performance ≥ 90, LCP ≤ 2.5s, CLS ≤ 0.1 and TBT ≤ 200ms.
+- When I open Events between January and March 2027, then the Ongoing or Future tab and the calendar still show events.
+- When I look at the project root and `design/`, then there are no test outputs or copies of the repository there.
+- When I unzip the package made with `git archive`, then the newest reports are included.
+
+Status: **Done** (9 December 2026). Evidence: `evidence/lighthouse/summary.txt` (18 of 18 pages within the limits), `evidence/tests/file-test.txt`, `evidence/tests/lcp-check.txt`, `evidence/accessibility/axe-results.txt`.
 
 ## 6. Out of scope (next semester)
 
@@ -394,3 +406,6 @@ Status: **Done** (1 December 2026). Evidence: `evidence/tests/file-test.txt`, `e
 | 30 Nov 2026 | Dates from the current date | Past events shown as coming |
 | 30 Nov 2026 | `server/` folder; cropped banner photos | Clear structure and speed |
 | 1 Dec 2026 | Relative page addresses and a data copy for double-click use | The site is checked without a server |
+| 9 Dec 2026 | Lighthouse measured again for all 18 pages in a clean browser profile | Five reports held a Chrome error page; two older reports were above the CLS limit |
+| 9 Dec 2026 | Five example events for January–March 2027; weekly market until December 2027 | The sample events ended on 23 December 2026 |
+| 9 Dec 2026 | Test outputs moved into `evidence/tests/`; stray `design/.git` removed; DoD-37 and DoD-38 added | Newest results were outside `evidence/` and not committed |

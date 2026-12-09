@@ -44,8 +44,8 @@ Another port: `python server/serve.py 8001`. Server stop: Ctrl+C.
 | --- | --- |
 | Pages and features | Complete: 18 pages, responsive, open by double-click or through the server |
 | Automated tests | Passed in Chrome, Edge and Firefox; accessibility check without violations |
-| HTML validation | CSS valid; latest HTML run pending |
-| Speed | Not measured after the latest changes |
+| HTML and CSS validation | 0 errors on all 18 pages and in the stylesheet (9 December 2026) |
+| Speed (Lighthouse mobile, lab) | All 18 pages within the limits: Performance 100, LCP ≤ 1.7 s (9 December 2026) |
 | Manual tests (keyboard, screen reader, Safari, second computer) | Not run |
 | Photo and map licences | Not confirmed |
 
@@ -92,7 +92,7 @@ The package contains committed files only, without `.env` and the Git history.
 | `pages/privacy.html` | Privacy policy |
 | `404.html` | Error page |
 
-Event dates follow the current date. The sample events run until December 2026.
+Event dates follow the current date. The sample events run until March 2027; the weekly farmers' market until December 2027.
 
 ## Technology
 

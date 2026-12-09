@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-09",
   "items": [
     {
       "id": "farmers-market",
@@ -8,7 +8,7 @@
       "place": "Beroun",
       "venue": "Husovo náměstí, Beroun",
       "start": "2026-03-07",
-      "end": "2026-12-19",
+      "end": "2027-12-18",
       "weekdays": [
         5
       ],
@@ -33,7 +33,7 @@
           "hidden": "Farmers’ market"
         },
         "from": "2026-03-07T08:00",
-        "to": "2026-12-19T12:00",
+        "to": "2027-12-18T12:00",
         "photo": {
           "src": "/assets/img/places/beroun-market-960.webp",
           "srcset": "/assets/img/places/beroun-market-480.webp 480w, /assets/img/places/beroun-market-720.webp 720w, /assets/img/places/beroun-market-960.webp 960w",
@@ -441,6 +441,261 @@
           "height": 480,
           "alt": "Glasses of red and white wine"
         }
+      }
+    },
+    {
+      "id": "winter-tasting",
+      "title": "Winter wine tasting at Vinice Na Stráni",
+      "type": "Tasting",
+      "place": "Tetín",
+      "venue": "Vinice Na Stráni, Na Stráni 3, Tetín",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "weekdays": null,
+      "time": [
+        "15:00",
+        "19:00"
+      ],
+      "image": "/assets/img/wine/wine-glasses-720.webp",
+      "short": "Winter wine tasting",
+      "card": {
+        "tag": "Tasting",
+        "title": "Winter wine tasting at Vinice Na Stráni",
+        "badge": [
+          "Jan",
+          "16"
+        ],
+        "when": "Sat 16 Jan 2027, 15:00-19:00",
+        "summary": "Young wines of the 2026 vintage with local cheese",
+        "link": {
+          "url": "/pages/producers/producer-vineyard.html",
+          "label": "Visit the vineyard",
+          "hidden": "Winter wine tasting"
+        },
+        "from": "2027-01-16T15:00",
+        "to": "2027-01-16T19:00",
+        "photo": {
+          "src": "/assets/img/wine/wine-glasses-720.webp",
+          "srcset": "/assets/img/wine/wine-glasses-480.webp 480w, /assets/img/wine/wine-glasses-720.webp 720w",
+          "width": 720,
+          "height": 480,
+          "alt": "Glasses of red and white wine"
+        }
+      },
+      "cs": {
+        "tag": "Ochutnávka",
+        "title": "Zimní ochutnávka vín na Vinici Na Stráni",
+        "badge": [
+          "led",
+          "16"
+        ],
+        "when": "so 16. 1. 2027, 15:00-19:00",
+        "summary": "Mladá vína ročníku 2026 s místním sýrem",
+        "linkLabel": "Navštívit vinici"
+      }
+    },
+    {
+      "id": "sourdough-class",
+      "title": "Sourdough bread class at Pekárna Kvásek",
+      "type": "Workshop",
+      "place": "Beroun",
+      "venue": "Pekárna Kvásek, Plzeňská 18, Beroun",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "weekdays": null,
+      "time": [
+        "09:00",
+        "12:00"
+      ],
+      "image": "/assets/img/bakery/sourdough-960.webp",
+      "short": "Sourdough bread class",
+      "card": {
+        "tag": "Workshop",
+        "title": "Sourdough bread class at Pekárna Kvásek",
+        "badge": [
+          "Feb",
+          "6"
+        ],
+        "when": "Sat 6 Feb 2027, 9:00-12:00",
+        "summary": "Make your own starter and bake a loaf, 590 CZK",
+        "link": {
+          "url": "/pages/producers/producer-bakery.html",
+          "label": "Book a place",
+          "hidden": "Sourdough bread class"
+        },
+        "from": "2027-02-06T09:00",
+        "to": "2027-02-06T12:00",
+        "photo": {
+          "src": "/assets/img/bakery/sourdough-960.webp",
+          "srcset": "/assets/img/bakery/sourdough-480.webp 480w, /assets/img/bakery/sourdough-720.webp 720w, /assets/img/bakery/sourdough-960.webp 960w",
+          "width": 960,
+          "height": 1200,
+          "alt": "A sourdough loaf on a wooden board"
+        }
+      },
+      "cs": {
+        "tag": "Dílna",
+        "title": "Kurz kváskového chleba v Pekárně Kvásek",
+        "badge": [
+          "úno",
+          "6"
+        ],
+        "when": "so 6. 2. 2027, 9:00-12:00",
+        "summary": "Založte si vlastní kvásek a upečte bochník, 590 Kč",
+        "linkLabel": "Rezervovat místo"
+      }
+    },
+    {
+      "id": "masopust-market",
+      "title": "Masopust carnival market",
+      "type": "Market",
+      "place": "Beroun",
+      "venue": "Husovo náměstí, Beroun",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "weekdays": null,
+      "time": [
+        "10:00",
+        "16:00"
+      ],
+      "image": "/assets/img/places/beroun-old-town-720.webp",
+      "short": "Masopust market",
+      "card": {
+        "tag": "Market",
+        "title": "Masopust carnival market",
+        "badge": [
+          "Feb",
+          "13"
+        ],
+        "when": "Sat 13 Feb 2027, 10:00-16:00",
+        "summary": "Carnival parade, koblihy and producers' stalls",
+        "link": {
+          "url": "/pages/producer.html",
+          "label": "Who’s selling",
+          "hidden": "Masopust market"
+        },
+        "from": "2027-02-13T10:00",
+        "to": "2027-02-13T16:00",
+        "photo": {
+          "src": "/assets/img/places/beroun-old-town-720.webp",
+          "srcset": "/assets/img/places/beroun-old-town-480.webp 480w, /assets/img/places/beroun-old-town-720.webp 720w",
+          "width": 720,
+          "height": 480,
+          "alt": "Plzeňská brána in Beroun old town"
+        }
+      },
+      "cs": {
+        "tag": "Trh",
+        "title": "Masopustní trh",
+        "badge": [
+          "úno",
+          "13"
+        ],
+        "when": "so 13. 2. 2027, 10:00-16:00",
+        "summary": "Masopustní průvod, koblihy a stánky výrobců",
+        "linkLabel": "Kdo prodává"
+      }
+    },
+    {
+      "id": "cheese-workshop",
+      "title": "Goat cheese making at Farma Pod Skalou",
+      "type": "Workshop",
+      "place": "Srbsko",
+      "venue": "Farma Pod Skalou, Pod Skalou 12, Srbsko",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "weekdays": null,
+      "time": [
+        "10:00",
+        "13:00"
+      ],
+      "image": "/assets/img/dairy/goat-cheese-960.webp",
+      "short": "Goat cheese workshop",
+      "card": {
+        "tag": "Workshop",
+        "title": "Goat cheese making at Farma Pod Skalou",
+        "badge": [
+          "Mar",
+          "13"
+        ],
+        "when": "Sat 13 Mar 2027, 10:00-13:00",
+        "summary": "Make fresh cheese and tvaroh with the farmers, 450 CZK",
+        "link": {
+          "url": "/pages/producers/producer-farma.html",
+          "label": "Book a place",
+          "hidden": "Goat cheese workshop"
+        },
+        "from": "2027-03-13T10:00",
+        "to": "2027-03-13T13:00",
+        "photo": {
+          "src": "/assets/img/dairy/goat-cheese-960.webp",
+          "srcset": "/assets/img/dairy/goat-cheese-480.webp 480w, /assets/img/dairy/goat-cheese-720.webp 720w, /assets/img/dairy/goat-cheese-960.webp 960w",
+          "width": 960,
+          "height": 540,
+          "alt": "Fresh goat cheese on a board"
+        }
+      },
+      "cs": {
+        "tag": "Dílna",
+        "title": "Výroba kozího sýra na Farmě Pod Skalou",
+        "badge": [
+          "bře",
+          "13"
+        ],
+        "when": "so 13. 3. 2027, 10:00-13:00",
+        "summary": "Vyrobte si s farmáři čerstvý sýr a tvaroh, 450 Kč",
+        "linkLabel": "Rezervovat místo"
+      }
+    },
+    {
+      "id": "easter-market",
+      "title": "Easter market on Husovo náměstí",
+      "type": "Market",
+      "place": "Beroun",
+      "venue": "Husovo náměstí, Beroun",
+      "start": "2027-03-27",
+      "end": "2027-03-28",
+      "weekdays": null,
+      "time": [
+        "09:00",
+        "17:00"
+      ],
+      "image": "/assets/img/places/beroun-market-960.webp",
+      "short": "Easter market",
+      "card": {
+        "tag": "Market",
+        "title": "Easter market on Husovo náměstí",
+        "badge": [
+          "Mar",
+          "27-28"
+        ],
+        "when": "27-28 Mar 2027, 9:00-17:00",
+        "summary": "Painted eggs, pomlázky, ceramics and spring food",
+        "link": {
+          "url": "/pages/producer.html",
+          "label": "Who’s selling",
+          "hidden": "Easter market"
+        },
+        "from": "2027-03-27T09:00",
+        "to": "2027-03-28T17:00",
+        "photo": {
+          "src": "/assets/img/places/beroun-market-960.webp",
+          "srcset": "/assets/img/places/beroun-market-480.webp 480w, /assets/img/places/beroun-market-720.webp 720w, /assets/img/places/beroun-market-960.webp 960w",
+          "width": 960,
+          "height": 883,
+          "alt": "Market stalls on Husovo náměstí in Beroun"
+        }
+      },
+      "cs": {
+        "tag": "Trh",
+        "title": "Velikonoční trh na Husově náměstí",
+        "badge": [
+          "bře",
+          "27-28"
+        ],
+        "when": "27.-28. 3. 2027, 9:00-17:00",
+        "summary": "Kraslice, pomlázky, keramika a jarní dobroty",
+        "linkLabel": "Kdo prodává"
       }
     }
   ]

@@ -1,24 +1,20 @@
-LCP check (headless Chrome, lab only, not field data), 26 November 2026
-Settings: 412x823 px, DPR 1.75, 150 ms latency, 1.6 Mbit/s down, CPU 4x slower, no cache (similar to the Lighthouse mobile preset,
-but applied throttling, which is stricter than the simulated throttling Lighthouse uses). Tool: evidence/tools/lcp-check.js
+LCP check, 2026-12-09: 412x823 px, DPR 1.75, 150 ms latency, 1.6 Mbit/s, CPU 4x slower, no cache
 
-Before = before the sizes fix, one run. After = median of 3 runs. CLS was 0.000 on every page in every run.
-
-Page                       Before             After (runs)   Median
-index.html                 1880 ms       2108 / 1916 / 2156   2108 ms
-index-cs.html              2804 ms       2136 / 2056 / 2672   2136 ms
-products.html              1876 ms       1664 / 1524 / 1516   1524 ms
-producer.html              1864 ms       1580 / 1956 / 1812   1812 ms
-producer-farma.html        2064 ms       2188 / 1928 / 2300   2188 ms
-producer-cellar.html       2540 ms       2288 / 2008 / 2512   2288 ms
-producer-bakery.html       2484 ms       2224 / 2624 / 2228   2228 ms
-producer-ceramics.html     1716 ms       2068 / 2216 / 2116   2116 ms
-producer-vineyard.html     2404 ms       2928 / 2172 / 2056   2172 ms
-producer-statek.html       2620 ms       1952 / 2396 / 1360   1952 ms
-producer-keramika.html     2676 ms       1828 / 2256 / 1804   1828 ms
-producer-hostim.html       3176 ms       1996 / 2520 / 2120   2120 ms
-events.html                2464 ms       2016 / 2732 / 2724   2724 ms
-contact-about.html         2300 ms       1668 / 2156 / 2632   2156 ms
-plan.html                  2312 ms       1920 / 2440 / 2716   2440 ms
-privacy.html               1256 ms       1316 / 1712 / 1700   1700 ms
-404.html                   1488 ms       1320 / 1548 / 1184   1320 ms
+index.html                               LCP   684 ms   CLS 0.000   h1
+pages/index-cs.html                      LCP   692 ms   CLS 0.000   p.lead
+pages/products.html                      LCP   652 ms   CLS 0.000   img market-veg-720.webp
+pages/producer.html                      LCP   640 ms   CLS 0.000   img bg-cesky-kras-quarry-720.webp
+pages/producers/producer-farma.html      LCP   676 ms   CLS 0.000   img.u-photo cover-dairy-720.webp
+pages/producers/producer-cellar.html     LCP   708 ms   CLS 0.000   img.u-photo wine-cellar-banner-720.webp
+pages/producers/producer-bakery.html     LCP   796 ms   CLS 0.000   img.u-photo sourdough-banner-720.webp
+pages/producers/producer-ceramics.html   LCP   648 ms   CLS 0.000   img.u-photo ceramics-studio-720.webp
+pages/producers/producer-vineyard.html   LCP  1096 ms   CLS 0.000   img.u-photo red-grapes-banner-720.webp
+pages/producers/producer-statek.html     LCP   624 ms   CLS 0.000   img.u-photo statek-cover-480.webp
+pages/producers/producer-keramika.html   LCP   672 ms   CLS 0.000   img.u-photo keramika-cover-720.webp
+pages/producers/producer-hostim.html     LCP   700 ms   CLS 0.000   img.u-photo hostim-cover-banner-720.webp
+pages/events.html                        LCP  1112 ms   CLS 0.000   img bg-beroun-flowers-720.webp
+pages/contact-about.html                 LCP   684 ms   CLS 0.000   img bg-karlstejn-720.webp
+pages/register.html                      LCP  1076 ms   CLS 0.000   img bg-velka-amerika-720.webp
+pages/plan.html                          LCP  1108 ms   CLS 0.000   img bg-velka-amerika-720.webp
+pages/privacy.html                       LCP   520 ms   CLS 0.000   p
+404.html                                 LCP   568 ms   CLS 0.000   p.notice

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-09",
   "producers": [
     {
       "id": "farma",
@@ -387,7 +387,7 @@
       "venue": "Husovo náměstí, Beroun",
       "when": "every Saturday, 8:00-12:00",
       "start": "2026-03-07",
-      "end": "2026-12-19",
+      "end": "2027-12-18",
       "weekdays": [
         5
       ],
@@ -540,6 +540,91 @@
       ],
       "info": "Local cheese with Tetín wines",
       "url": "/pages/events.html#cheese-wine"
+    },
+    {
+      "id": "winter-tasting",
+      "title": "Winter wine tasting at Vinice Na Stráni",
+      "type": "Tasting",
+      "place": "Tetín",
+      "venue": "Vinice Na Stráni, Na Stráni 3, Tetín",
+      "when": "Sat 16 Jan 2027, 15:00-19:00",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "weekdays": null,
+      "time": [
+        "15:00",
+        "19:00"
+      ],
+      "info": "Young wines of the 2026 vintage with local cheese",
+      "url": "/pages/events.html#winter-tasting"
+    },
+    {
+      "id": "sourdough-class",
+      "title": "Sourdough bread class at Pekárna Kvásek",
+      "type": "Workshop",
+      "place": "Beroun",
+      "venue": "Pekárna Kvásek, Plzeňská 18, Beroun",
+      "when": "Sat 6 Feb 2027, 9:00-12:00",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "weekdays": null,
+      "time": [
+        "09:00",
+        "12:00"
+      ],
+      "info": "Make your own starter and bake a loaf, 590 CZK",
+      "url": "/pages/events.html#sourdough-class"
+    },
+    {
+      "id": "masopust-market",
+      "title": "Masopust carnival market",
+      "type": "Market",
+      "place": "Beroun",
+      "venue": "Husovo náměstí, Beroun",
+      "when": "Sat 13 Feb 2027, 10:00-16:00",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "weekdays": null,
+      "time": [
+        "10:00",
+        "16:00"
+      ],
+      "info": "Carnival parade, koblihy and producers' stalls",
+      "url": "/pages/events.html#masopust-market"
+    },
+    {
+      "id": "cheese-workshop",
+      "title": "Goat cheese making at Farma Pod Skalou",
+      "type": "Workshop",
+      "place": "Srbsko",
+      "venue": "Farma Pod Skalou, Pod Skalou 12, Srbsko",
+      "when": "Sat 13 Mar 2027, 10:00-13:00",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "weekdays": null,
+      "time": [
+        "10:00",
+        "13:00"
+      ],
+      "info": "Make fresh cheese and tvaroh with the farmers, 450 CZK",
+      "url": "/pages/events.html#cheese-workshop"
+    },
+    {
+      "id": "easter-market",
+      "title": "Easter market on Husovo náměstí",
+      "type": "Market",
+      "place": "Beroun",
+      "venue": "Husovo náměstí, Beroun",
+      "when": "27-28 Mar 2027, 9:00-17:00",
+      "start": "2027-03-27",
+      "end": "2027-03-28",
+      "weekdays": null,
+      "time": [
+        "09:00",
+        "17:00"
+      ],
+      "info": "Painted eggs, pomlázky, ceramics and spring food",
+      "url": "/pages/events.html#easter-market"
     }
   ],
   "places": [
