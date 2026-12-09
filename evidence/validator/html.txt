@@ -1,4 +1,4 @@
-W3C Nu HTML Checker (https://validator.w3.org/nu/), 2026-11-30
+W3C Nu HTML Checker (https://validator.w3.org/nu/), 2026-12-09
 
 404.html                 errors 0, warnings 0
 index.html               errors 0, warnings 0
@@ -17,5 +17,6 @@ producer-keramika.html   errors 0, warnings 0
 producer-statek.html     errors 0, warnings 0
 producer-vineyard.html   errors 0, warnings 0
 products.html            errors 0, warnings 0
+register.html            errors 0, warnings 0
 
 TOTAL: 0 errors, 0 warnings

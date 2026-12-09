@@ -1,0 +1,20 @@
+LCP check, 2026-12-09: 412x823 px, DPR 1.75, 150 ms latency, 1.6 Mbit/s, CPU 4x slower, no cache
+
+index.html                               LCP   932 ms   CLS 0.000   h1
+pages/index-cs.html                      LCP   924 ms   CLS 0.000   h1
+pages/products.html                      LCP   892 ms   CLS 0.000   img market-veg-720.webp
+pages/producer.html                      LCP   836 ms   CLS 0.000   img bg-cesky-kras-quarry-720.webp
+pages/producers/producer-farma.html      LCP   784 ms   CLS 0.000   img.u-photo cover-dairy-720.webp
+pages/producers/producer-cellar.html     LCP   788 ms   CLS 0.000   img.u-photo wine-cellar-banner-720.webp
+pages/producers/producer-bakery.html     LCP   940 ms   CLS 0.000   img.u-photo sourdough-banner-720.webp
+pages/producers/producer-ceramics.html   LCP   780 ms   CLS 0.000   img.u-photo ceramics-studio-720.webp
+pages/producers/producer-vineyard.html   LCP  1204 ms   CLS 0.000   img.u-photo red-grapes-banner-720.webp
+pages/producers/producer-statek.html     LCP   780 ms   CLS 0.000   img.u-photo statek-cover-480.webp
+pages/producers/producer-keramika.html   LCP   800 ms   CLS 0.000   img.u-photo keramika-cover-720.webp
+pages/producers/producer-hostim.html     LCP   820 ms   CLS 0.000   img.u-photo hostim-cover-banner-720.webp
+pages/events.html                        LCP  1052 ms   CLS 0.000   img bg-beroun-flowers-720.webp
+pages/contact-about.html                 LCP   884 ms   CLS 0.000   img bg-karlstejn-720.webp
+pages/register.html                      LCP  1016 ms   CLS 0.000   img bg-velka-amerika-720.webp
+pages/plan.html                          LCP   968 ms   CLS 0.000   img bg-velka-amerika-720.webp
+pages/privacy.html                       LCP   760 ms   CLS 0.000   p
+404.html                                 LCP   712 ms   CLS 0.000   p.notice

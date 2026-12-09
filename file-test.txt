@@ -1,0 +1,54 @@
+File test (no server), 2026-12-09, headless Chrome/158.0.8127.108
+
+PASS  360px 404.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px index.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/contact-about.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/events.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/index-cs.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/plan.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/privacy.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/producer.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/producers/producer-bakery.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/producers/producer-cellar.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/producers/producer-ceramics.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/producers/producer-farma.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/producers/producer-hostim.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/producers/producer-keramika.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/producers/producer-statek.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/producers/producer-vineyard.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/products.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  360px pages/register.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px 404.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px index.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/contact-about.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/events.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/index-cs.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/plan.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/privacy.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/producer.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/producers/producer-bakery.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/producers/producer-cellar.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/producers/producer-ceramics.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/producers/producer-farma.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/producers/producer-hostim.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/producers/producer-keramika.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/producers/producer-statek.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/producers/producer-vineyard.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/products.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+PASS  1280px pages/register.html  [broken images 0, error boxes 0, missing links 0, errors 0]
+
+Features
+PASS  home: products, events and week from data
+PASS  home search opens the filtered products  [2 products shown]
+PASS  products: category filter keeps working
+PASS  producers: 8 cards and map pins
+PASS  producer card opens its profile
+PASS  events: tabs, deep link and calendar
+PASS  contact form shows the thank-you dialog
+PASS  Plan my day makes a plan  [Your plan is ready.]
+PASS  assistant answers from the site data
+PASS  assistant link points to an existing file
+PASS  data copy (offline.js) matches the JSON files
+PASS  no console errors during the features  []
+
+Failed checks: 0

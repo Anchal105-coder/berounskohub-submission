@@ -1,4 +1,4 @@
-axe-core accessibility test, 2026-12-01, headless Chrome
+axe-core accessibility test, 2026-12-07, headless Chrome
 
 axe-core version: 4.14.1
 390px  index.html                                    violations 0, passed rules 47
@@ -56,7 +56,7 @@ axe-core version: 4.14.1
 1440px  pages/privacy.html                           violations 0, passed rules 40
 1440px  404.html                                     violations 0, passed rules 40
 390px  index.html, menu open                         violations 0, passed rules 47
-1440px  index.html, assistant open with an answer    violations 0, passed rules 50
+1440px  index.html, assistant open with an answer    violations 0, passed rules 49
 390px  contact-about.html, form errors shown         violations 0, passed rules 44
 1440px  contact-about.html, thank-you dialog         violations 0, passed rules 18
 390px  plan.html, plan shown                         violations 0, passed rules 48

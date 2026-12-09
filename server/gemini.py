@@ -17,9 +17,9 @@ ENV_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '.env'
 GOOGLE = os.environ.get('GEMINI_API_URL', 'https://generativelanguage.googleapis.com/v1beta/models/')
 # Fastest first; the next is tried on failure
 MODELS = [
-    'gemini-3.5-flash-lite',
+    'gemini-2.5-flash-lite',
     'gemini-flash-lite-latest',
-    'gemini-3.6-flash',
+    'gemini-2.5-flash',
     'gemini-flash-latest',
 ]
 MAX_BODY = 60000

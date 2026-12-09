@@ -1,4 +1,4 @@
-Schema Markup Validator (https://validator.schema.org/validate), 2026-11-30
+Schema Markup Validator (https://validator.schema.org/validate), 2026-12-09
 Only the JSON-LD blocks of each page were sent.
 
 404.html                                   no JSON-LD
