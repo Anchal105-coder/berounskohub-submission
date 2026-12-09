@@ -125,7 +125,7 @@ Evaluation date: 30 November 2026, updated 9 December 2026.
 | DoD-23 | JSON-LD valid in validator.schema.org | Met | `evidence/validator/schema.txt` (36 items, 0 errors, 0 warnings) |
 | DoD-24 | Pages in the sitemap | Met | `evidence/tests/seo-check.txt` (all except 404, which is `noindex`) |
 | DoD-25 | Student notice and authors | Met | TC-F16 |
-| DoD-26 | Chrome, Firefox, Safari, Edge | Partly met | Chrome 158, Edge 158 and Firefox 161 pass (30 Nov). Safari not run (`evidence/testing-protocol.md` TP-M03). |
+| DoD-26 | Chrome, Firefox, Safari, Edge | Partly met | Chrome 158, Edge 158 and Firefox 161 pass (30 Nov). Safari not run: no Mac or iPhone in the team (`evidence/testing-protocol.md` TP-M03). |
 | DoD-27 | PRD, DoD and AI log updated | Partly met | Some prompts in `AI-LOG.md` are reconstructed |
 | DoD-28 | Runs on a clean computer | Partly met | Offline run passed; other-computer test not run (section 4) |
 | DoD-29 | Every author can explain the code | Met | Walkthrough completed, confirmed by the authors on 30 November 2026 |

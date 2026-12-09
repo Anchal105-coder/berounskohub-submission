@@ -2,7 +2,7 @@
 
 Related: DoD-06, DoD-07 and DoD-26.
 
-Status: keyboard test (section 1) **done** on 9 December 2026 by Anchal Singh, all 10 checks passed. Sections 2–4: **Not run**.
+Status: keyboard test (section 1) **done** on 9 December 2026 by Anchal Singh, all 10 checks passed. Section 2 (screen reader): **Not run**. Section 3 (Safari): **Not run**, no Apple device in the team.
 
 ## Setup
 
@@ -85,7 +85,7 @@ Expected for each control: name, role and state. Wording differs between screen 
 
 ## 3. Safari
 
-Date: ______________  Device, system and Safari version: ______________________
+Date: 9 December 2026  Result: **Not run.** No member of the team has a Mac or an iPhone, so Safari could not be tested. The site was tested in Chrome 158, Edge 158 and Firefox 161 instead (`evidence/tests/`).
 
 | Device | Setup |
 | --- | --- |
