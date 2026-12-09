@@ -140,4 +140,4 @@ Settings: `apiBase` and `mock: false` in `src/assets/js/config.js`, which also l
 
 - [Figma design file](https://www.figma.com/design/zWxI0FcO84osW0l8Z9LD7H/ClientSide_Group4) (sign-in required)
 - Figma prototypes: [desktop](https://www.figma.com/proto/zWxI0FcO84osW0l8Z9LD7H/ClientSide_Group4?page-id=3%3A2&node-id=32-2&starting-point-node-id=32%3A2), [tablet](https://www.figma.com/proto/zWxI0FcO84osW0l8Z9LD7H/ClientSide_Group4?page-id=58%3A13&node-id=59-4&starting-point-node-id=59%3A4), [mobile](https://www.figma.com/proto/zWxI0FcO84osW0l8Z9LD7H/ClientSide_Group4?page-id=58%3A14&node-id=61-1565&starting-point-node-id=61%3A1565)
-- [Git repository](https://github.com/tyche-lab/berounskohub)
+- [Git repository](https://github.com/Anchal105-coder/berounskohub-submission)
