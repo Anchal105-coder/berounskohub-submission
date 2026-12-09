@@ -106,7 +106,7 @@ Evaluation date: 30 November 2026, updated 9 December 2026.
 | DoD-04 | No keys or passwords | Met | `evidence/tests/secret-check.txt` |
 | DoD-05 | axe / Lighthouse accessibility, 0 errors | Met | `evidence/accessibility/axe-results.txt` (9 Dec: 59 page states, 0 violations); Lighthouse accessibility 100 on all pages |
 | DoD-06 | Keyboard only, visible focus | Met | Manual test K1–K10 passed, 9 Dec 2026, Anchal Singh, Chrome 158 (`evidence/accessibility/manual-tests.md`, `evidence/screenshots/manual/`) |
-| DoD-07 | Screen reader test | Not met | Not run (`evidence/accessibility/manual-tests.md`) |
+| DoD-07 | Screen reader test | Not met | Not run before submission (`evidence/accessibility/manual-tests.md`); ARIA names, roles and states checked by axe |
 | DoD-08 | Contrast ≥ 4.5:1 | Met | Ratios in `design/DESIGN.md`. No axe `color-contrast` violations on 30 Nov. |
 | DoD-09 | Reduced motion respected | Met | `src/assets/css/style.css` section 19 (`prefers-reduced-motion: reduce`) |
 | DoD-10 | Semantic HTML first, ARIA by APG | Met | Native `<dialog>`, `<details>`, `<nav>`, form labels. Tabs follow the APG pattern (`src/assets/js/main.js`, Tabs section). TC-F11. |

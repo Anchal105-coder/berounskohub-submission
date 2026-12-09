@@ -51,7 +51,7 @@ Date: 9 December 2026  Tester: Anchal Singh  Browser and version: Chrome 158.0.8
 
 ## 2. Screen reader
 
-Date: ______________  Screen reader, version and browser: ______________________
+Date: 9 December 2026  Result: **Not run.** The team did not complete the NVDA test before submission. Accessibility is covered by axe (0 violations in 59 page states) and the manual keyboard test (K1–K10 passed).
 
 | Screen reader | Setup and keys |
 | --- | --- |

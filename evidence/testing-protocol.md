@@ -47,7 +47,7 @@ Automated cases use the scripts in `evidence/tools/`. Manual cases are marked **
 | ID | Area | Test | Expected | Tester | Date | Result |
 | --- | --- | --- | --- | --- | --- | --- |
 | TP-M01 | Keyboard | K1–K10, `accessibility/manual-tests.md` | Full keyboard use, visible focus | Anchal Singh | 9 Dec 2026 | Pass (10 of 10, screenshots in `screenshots/manual/`) |
-| TP-M02 | Screen reader | S1–S11, same file | Correct names, roles and states | Yati Su | | Not run |
+| TP-M02 | Screen reader | S1–S11, same file | Correct names, roles and states | – | 9 Dec 2026 | Not run: not completed before submission |
 | TP-M03 | Safari | Section 3, same file | Main flows work | – | 9 Dec 2026 | Not run: no Mac or iPhone in the team |
 | TP-M04 | Other computer (DoD-28) | C1–C9, `../EVALUATION.md` section 4 | Runs using the README only | Yati Su | | Not run |
 | TP-M05 | Design | Pages against Figma at three widths | Differences as listed in `../design/DESIGN.md` | Yati Su | | Not run |
